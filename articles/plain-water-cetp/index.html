@@ -17,9 +17,9 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
-<meta name="theme-color" content="#081c36">
+<meta name="theme-color" content="#03101c">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4XCYSLSEVN"></script>
 <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag("js", new Date()); gtag("config", "G-4XCYSLSEVN");</script>
@@ -33,29 +33,30 @@
 <meta name="twitter:title" content="Plain Water: CETP">
 <meta name="twitter:description" content="When a district holds two hundred small factories and none of them can afford a treatment plant, the answer is one plant for all of them. What a common effluent treatment plant is, why India built hundreds, why they are harder to run than any plant that serves one owner, and what decides whether the shared kidney works.">
 <meta name="twitter:image" content="https://thirstyplanet.media/assets/articles/plain-water-cetp/etp-walkway.jpg">
+<script>document.documentElement.classList.add('js')</script>
 </head>
-<body>
-
-<header class="top">
-  <a class="wordmark" href="/"><span class="w1">THIRSTY</span> <span class="w2">PLANET</span></a>
-  <nav>
+<body class="has-over">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top top--over" id="siteTop">
+  <a class="wordmark" href="/" aria-label="Thirsty Planet, home"><span class="w1">THIRSTY</span> <span class="w2">PLANET</span></a>
+  <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="siteNav"><span class="menu-ic" aria-hidden="true"><i></i><i></i></span><span class="menu-label">Menu</span></button>
+  <nav id="siteNav" aria-label="Main">
     <div class="nav-dd">
-      <a href="/articles/" class="on">Articles</a>
-      <div class="dd-menu"><div class="dd-list"><a href="/articles/thirsty/">Thirsty</a><a href="/articles/thirsty-industries/">Thirsty Industries</a><a href="/articles/plain-water/">Plain Water</a><a href="/articles/thirsty-places/">Thirsty Places</a><a href="/articles/myth/">Myth</a><a href="/articles/foundations/">Foundations</a></div></div>
+      <a href="/articles/" class="on" aria-current="page">Stories</a>
+      <div class="dd-menu"><div class="dd-list"><a href="/articles/thirsty/"><span class="dot" style="background:#8FC3EC"></span>Thirsty</a><a href="/articles/thirsty-industries/"><span class="dot" style="background:#8FC3EC"></span>Thirsty Industries</a><a href="/articles/plain-water/"><span class="dot" style="background:#7FD9C8"></span>Plain Water</a><a href="/articles/thirsty-places/"><span class="dot" style="background:#5DAEFF"></span>Thirsty Places</a><a href="/articles/myth/"><span class="dot" style="background:#E8C98A"></span>Myth</a><a href="/articles/foundations/"><span class="dot" style="background:#A8D4F0"></span>Foundations</a></div></div>
     </div>
-    <a href="/posts.html">Posts</a>
+    <a href="/watch.html">Watch</a>
     <a href="/news.html">News</a>
-    <a href="/#watch">Watch</a>
-    <a href="/#listen">Listen</a>
     <a href="/#about">About</a>
+    <span class="nav-social">
+      <a href="https://www.instagram.com/thirsty.planet/" target="_blank" rel="noopener" aria-label="Thirsty Planet on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2m0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4m0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8m6.4-10.4a1.4 1.4 0 1 1-2.8 0 1.4 1.4 0 0 1 2.8 0" fill="currentColor"/></svg></a>
+      <a href="https://www.youtube.com/@thirsty.planet" target="_blank" rel="noopener" aria-label="Thirsty Planet on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.6c-.3-1-1-1.8-2-2C19.2 5.1 12 5.1 12 5.1s-7.2 0-9 .5c-1 .3-1.7 1-2 2C.5 9.4.5 12 .5 12s0 2.6.5 4.4c.3 1 1 1.8 2 2 1.8.5 9 .5 9 .5s7.2 0 9-.5c1-.3 1.7-1 2-2 .5-1.8.5-4.4.5-4.4s0-2.6-.5-4.4zM9.7 15.3V8.7L15.8 12l-6.1 3.3z" fill="currentColor"/></svg></a>
+    </span>
   </nav>
-  <div class="social">
-    <a href="https://www.instagram.com/thirsty.planet/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2m0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4m0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8m6.4-10.4a1.4 1.4 0 1 1-2.8 0 1.4 1.4 0 0 1 2.8 0" fill="currentColor"/></svg></a>
-    <a href="https://www.youtube.com/@thirsty.planet" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.6c-.3-1-1-1.8-2-2C19.2 5.1 12 5.1 12 5.1s-7.2 0-9 .5c-1 .3-1.7 1-2 2C.5 9.4.5 12 .5 12s0 2.6.5 4.4c.3 1 1 1.8 2 2 1.8.5 9 .5 9 .5s7.2 0 9-.5c1-.3 1.7-1 2-2 .5-1.8.5-4.4.5-4.4s0-2.6-.5-4.4zM9.7 15.3V8.7L15.8 12l-6.1 3.3z" fill="currentColor"/></svg></a>
-  </div>
 </header>
 
-<main>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<main id="main">
   <article class="art">
 
     <section class="art-hero">
@@ -66,8 +67,10 @@
         <p class="art-hero-lede">When a district holds two hundred small factories and none of them can afford a treatment plant, the answer is one plant for all of them. What a common effluent treatment plant is, why India built hundreds, why they are harder to run than any plant that serves one owner, and what decides whether the shared kidney works.</p>
         
           <p class="art-meta">
+            <a class="cat" href="/articles/plain-water/"><span class="dot" style="background:#7FD9C8"></span>Plain Water</a>
             <time datetime="2026-09-21">21 September 2026</time>
-            <span class="art-by"> · By <a href="https://thirstyplanet.media/#about" rel="author">Cesar Chu Ortega</a>, founder of Aguato · 7 min read</span>
+            <span>7 min read</span>
+            <span class="art-by">By <a href="https://thirstyplanet.media/#about" rel="author">Cesar Chu Ortega</a></span>
           </p>
       </div>
     </section>
@@ -117,6 +120,10 @@
         <ol><li>Central Pollution Control Board (India). Performance evaluation of common effluent treatment plants; guidelines and standards for CETPs.</li><li>World Bank (2014). Common effluent treatment plants: a review of experience in India and elsewhere.</li><li>Tamil Nadu Pollution Control Board and the Madras High Court orders on Tirupur's CETPs and zero liquid discharge, 2011 onwards.</li><li>Reporting on the Savar tannery estate's central effluent treatment plant, Dhaka, from 2017.</li><li>Photographs: Cesar Chu Ortega, from common effluent treatment plants in India and Bangladesh; inline: Tirupur by vaikundaraja (CC BY-SA) via Wikimedia Commons; inline: Gresham Wastewater Treatment Plant secondary clarifiers 2025 by PortlandAppraisalBlog (CC BY-SA) via Wikimedia Commons.</li></ol>
       </section>
         
+        <aside class="art-author" aria-label="About the author">
+          <p><strong>Cesar Chu Ortega</strong>Written from inside the water industry by the founder of Aguato. Thirsty Planet is the media branch of Aguato, and the editorial voice is its own. <a href="/#about">About Thirsty Planet</a></p>
+        </aside>
+        
         <div class="art-share share-bottom" aria-label="Share this article">
           <span>Share</span>
           <a class="share-ic" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fthirstyplanet.media%2Farticles%2Fplain-water-cetp%2F" target="_blank" rel="noopener" aria-label="Share on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 2H3.6A1.6 1.6 0 0 0 2 3.6v16.8A1.6 1.6 0 0 0 3.6 22h16.8a1.6 1.6 0 0 0 1.6-1.6V3.6A1.6 1.6 0 0 0 20.4 2zM8 19H5V9h3v10zM6.5 7.7a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5zM19 19h-3v-4.9c0-1.2 0-2.7-1.6-2.7s-1.9 1.3-1.9 2.6V19h-3V9h2.9v1.4h.1a3.2 3.2 0 0 1 2.8-1.6c3 0 3.6 2 3.6 4.6V19z" fill="currentColor"/></svg></a>
@@ -132,28 +139,28 @@
       <div class="band-inner">
         
       <div class="art-more-head">
-        <h2>Keep reading</h2>
-        <a href="/articles/">All articles</a>
+        <h2>More stories</h2>
+        <a class="more" href="/articles/">All stories <svg class="arr" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
       </div>
-      <nav class="art-grid" aria-label="More articles">
+      <nav class="art-grid" aria-label="More stories">
         <a class="art-grid-card" href="/articles/plain-water-coagulation/">
           <span class="mc-art photo"><picture><source type="image/webp" srcset="/assets/articles/plain-water-coagulation/beakers-pair-1800.webp 1800w, /assets/articles/plain-water-coagulation/beakers-pair-900.webp 900w" sizes="(min-width: 900px) 30vw, 100vw"><img src="/assets/articles/plain-water-coagulation/beakers-pair.jpg" alt="" width="1800" height="1351" loading="lazy"></picture></span>
           <span class="mc-body">
-            <span class="mc-kicker" style="color:#7FD9C8">Plain Water</span>
+            <span class="mc-kicker"><span class="dot" style="background:#7FD9C8"></span>Plain Water</span>
             <span class="mc-title">Plain Water: Coagulation</span>
           </span>
         </a>
         <a class="art-grid-card" href="/articles/plain-water-constructed-wetlands/">
           <span class="mc-art photo"><picture><source type="image/webp" srcset="/assets/articles/plain-water-constructed-wetlands/plain-water-constructed-wetlands-hero-1800.webp 1800w, /assets/articles/plain-water-constructed-wetlands/plain-water-constructed-wetlands-hero-900.webp 900w" sizes="(min-width: 900px) 30vw, 100vw"><img src="/assets/articles/plain-water-constructed-wetlands/plain-water-constructed-wetlands-hero.jpg" alt="" width="1800" height="1200" loading="lazy"></picture></span>
           <span class="mc-body">
-            <span class="mc-kicker" style="color:#7FD9C8">Plain Water</span>
+            <span class="mc-kicker"><span class="dot" style="background:#7FD9C8"></span>Plain Water</span>
             <span class="mc-title">Plain Water: Constructed Wetlands</span>
           </span>
         </a>
         <a class="art-grid-card" href="/articles/plain-water-water-towers/">
           <span class="mc-art photo"><picture><source type="image/webp" srcset="/assets/articles/plain-water-water-towers/plain-water-water-towers-hero-1800.webp 1800w, /assets/articles/plain-water-water-towers/plain-water-water-towers-hero-900.webp 900w" sizes="(min-width: 900px) 30vw, 100vw"><img src="/assets/articles/plain-water-water-towers/plain-water-water-towers-hero.jpg" alt="" width="1800" height="1200" loading="lazy"></picture></span>
           <span class="mc-body">
-            <span class="mc-kicker" style="color:#7FD9C8">Plain Water</span>
+            <span class="mc-kicker"><span class="dot" style="background:#7FD9C8"></span>Plain Water</span>
             <span class="mc-title">Plain Water: Water Towers</span>
           </span>
         </a>
@@ -163,30 +170,44 @@
   </article>
 </main>
 
-<footer>
-  <div class="footer-top">
-    <div class="footer-brand">
-      <img src="/assets/globe-new.png" alt="">
-      <span class="wordmark"><span class="w1">THIRSTY</span> <span class="w2">PLANET</span></span>
+<footer class="foot">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <p class="foot-mast" aria-hidden="true"><span>Thirsty</span> <span>Planet</span></p>
+      <p class="foot-tag">Understanding water, <em>before it's gone.</em></p>
     </div>
-    <div class="footer-contact">
-      <h3>For collaborations</h3>
-      <a class="mail" href="mailto:cesar@aguato.com">cesar@aguato.com</a>
-      <div class="footer-social">
+    <div class="foot-cols">
+      <nav class="foot-col" aria-label="Stories">
+        <h2>Read</h2>
+        <a href="/articles/">All stories</a>
+        <a href="/articles/thirsty/">Thirsty</a>
+        <a href="/articles/thirsty-industries/">Thirsty Industries</a>
+        <a href="/articles/plain-water/">Plain Water</a>
+        <a href="/articles/thirsty-places/">Thirsty Places</a>
+        <a href="/articles/myth/">Myth</a>
+        <a href="/articles/foundations/">Foundations</a>
+      </nav>
+      <nav class="foot-col" aria-label="Watch and follow">
+        <h2>Watch and follow</h2>
+        <a href="/watch.html">Watch</a>
+        <a href="/listen.html">Podcast</a>
+        <a href="/news.html">Water news</a>
+        <a href="/posts.html">Instagram posts</a>
+        <a href="https://www.youtube.com/@thirsty.planet" target="_blank" rel="noopener">YouTube</a>
         <a href="https://www.instagram.com/thirsty.planet/" target="_blank" rel="noopener">Instagram</a>
         <a href="https://www.linkedin.com/company/thirsty-planet" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://www.youtube.com/@thirsty.planet" target="_blank" rel="noopener">YouTube</a>
+        <a href="/feed.xml">RSS feed</a>
+      </nav>
+      <div class="foot-col">
+        <h2>Contact</h2>
+        <a class="mail" href="mailto:cesar@aguato.com">cesar@aguato.com</a>
+        <p>Thirsty Planet is the media branch of <a href="https://aguato.com" target="_blank" rel="noopener">Aguato</a>. The editorial voice is its own.</p>
       </div>
     </div>
+    <p class="fine">© 2026 Thirsty Planet. Figures follow the Water Footprint Network method unless a story says otherwise. Every story lists its sources.</p>
   </div>
-  <p>thirstyplanet.media · By the founder of <a href="https://www.instagram.com/aguato/" target="_blank" rel="noopener">@aguato</a></p>
-  <p class="fine">© 2026 Thirsty Planet. Sources: Water Footprint Network, Mekonnen &amp; Hoekstra (2011), USGS.</p>
 </footer>
+<script src="/site.js" defer></script>
 
-<script>
-  document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', () => {
-    navigator.clipboard.writeText(b.dataset.copy).then(() => { b.classList.add('done'); b.title = 'Copied'; setTimeout(() => { b.classList.remove('done'); b.title = 'Copy link'; }, 1600); });
-  }));
-</script>
 </body>
 </html>

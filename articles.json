@@ -8,7 +8,24 @@
     "date": "2026-11-12",
     "minutes": 8,
     "cover": "assets/articles/myth-alkaline-water/myth-alkaline-water-hero.jpg",
-    "url": "articles/myth-alkaline-water/"
+    "url": "articles/myth-alkaline-water/",
+    "number": "7.4",
+    "subject": "the pH at which the body holds its blood, within a few hundredths either way, by the lungs and the kidneys, whatever the pH of the water that is drunk, which meets stomach acid at a pH of about 2 on the way in",
+    "hero": {
+      "src": "assets/articles/myth-alkaline-water/myth-alkaline-water-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/myth-alkaline-water/myth-alkaline-water-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/myth-alkaline-water/myth-alkaline-water-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-constructed-wetlands",
@@ -19,7 +36,24 @@
     "date": "2026-11-12",
     "minutes": 8,
     "cover": "assets/articles/plain-water-constructed-wetlands/plain-water-constructed-wetlands-hero.jpg",
-    "url": "articles/plain-water-constructed-wetlands/"
+    "url": "articles/plain-water-constructed-wetlands/",
+    "number": "5 m²",
+    "subject": "of reed bed for each person served, the rule of thumb for a horizontal flow constructed wetland treating settled sewage, against a fraction of a square metre for a conventional works, which is the whole trade: land in place of machinery and power",
+    "hero": {
+      "src": "assets/articles/plain-water-constructed-wetlands/plain-water-constructed-wetlands-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-constructed-wetlands/plain-water-constructed-wetlands-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-constructed-wetlands/plain-water-constructed-wetlands-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-water-towers",
@@ -30,7 +64,24 @@
     "date": "2026-11-12",
     "minutes": 8,
     "cover": "assets/articles/plain-water-water-towers/plain-water-water-towers-hero.jpg",
-    "url": "articles/plain-water-water-towers/"
+    "url": "articles/plain-water-water-towers/",
+    "number": "10 m",
+    "subject": "of height gives one bar of pressure at the tap, which is why a water tower stands thirty to fifty metres above the houses it serves and why the level of the water in it, and not the amount, sets the force of every shower in the town",
+    "hero": {
+      "src": "assets/articles/plain-water-water-towers/plain-water-water-towers-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-water-towers/plain-water-water-towers-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-water-towers/plain-water-water-towers-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-apple",
@@ -41,7 +92,24 @@
     "date": "2026-11-12",
     "minutes": 8,
     "cover": "assets/articles/thirsty-apple/thirsty-apple-hero.jpg",
-    "url": "articles/thirsty-apple/"
+    "url": "articles/thirsty-apple/",
+    "number": "125 L",
+    "subject": "of water for one apple of about 150 grams on the Water Footprint Network average, two thirds of it rain on the orchard, against about 230 litres for a glass of apple juice",
+    "hero": {
+      "src": "assets/articles/thirsty-apple/thirsty-apple-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-apple/thirsty-apple-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-apple/thirsty-apple-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-asparagus",
@@ -52,7 +120,24 @@
     "date": "2026-11-12",
     "minutes": 8,
     "cover": "assets/articles/thirsty-asparagus/thirsty-asparagus-hero.jpg",
-    "url": "articles/thirsty-asparagus/"
+    "url": "articles/thirsty-asparagus/",
+    "number": "2,150 L",
+    "subject": "of water for a kilogram of asparagus on the Water Footprint Network average, mostly rain, which says nothing about the bunch from the Ica valley of Peru, where almost all of it is pumped from a desert aquifer",
+    "hero": {
+      "src": "assets/articles/thirsty-asparagus/thirsty-asparagus-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-asparagus/thirsty-asparagus-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-asparagus/thirsty-asparagus-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-distilleries",
@@ -63,7 +148,24 @@
     "date": "2026-11-12",
     "minutes": 8,
     "cover": "assets/articles/thirsty-industries-distilleries/thirsty-industries-distilleries-hero.jpg",
-    "url": "articles/thirsty-industries-distilleries/"
+    "url": "articles/thirsty-industries-distilleries/",
+    "number": "10 to 15 L",
+    "subject": "of spent wash left behind for every litre of alcohol from a molasses distillery, by the Indian regulator's figures, with an oxygen demand a hundred times that of raw sewage",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-distilleries/thirsty-industries-distilleries-hero.jpg",
+      "w": 1800,
+      "h": 1195,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-distilleries/thirsty-industries-distilleries-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-distilleries/thirsty-industries-distilleries-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-soft-drinks",
@@ -74,7 +176,24 @@
     "date": "2026-11-12",
     "minutes": 8,
     "cover": "assets/articles/thirsty-industries-soft-drinks/thirsty-industries-soft-drinks-hero.jpg",
-    "url": "articles/thirsty-industries-soft-drinks/"
+    "url": "articles/thirsty-industries-soft-drinks/",
+    "number": "1.8 L",
+    "subject": "of water to make one litre of soft drink at the bottling plant, by the largest company's own reports, down from 2.7 in 2004, against well over a hundred litres for the sugar and the other ingredients grown to fill the same bottle",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-soft-drinks/thirsty-industries-soft-drinks-hero.jpg",
+      "w": 1800,
+      "h": 1394,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-soft-drinks/thirsty-industries-soft-drinks-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-soft-drinks/thirsty-industries-soft-drinks-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-london",
@@ -85,7 +204,24 @@
     "date": "2026-11-12",
     "minutes": 8,
     "cover": "assets/articles/thirsty-places-london/thirsty-places-london-hero.jpg",
-    "url": "articles/thirsty-places-london/"
+    "url": "articles/thirsty-places-london/",
+    "number": "600 mm",
+    "subject": "of rain a year on London, less than on Rome, Istanbul or Sydney, shared among about ten million people who lose roughly a quarter of their treated water to leaks from mains more than a century old",
+    "hero": {
+      "src": "assets/articles/thirsty-places-london/thirsty-places-london-hero.jpg",
+      "w": 1800,
+      "h": 1010,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-london/thirsty-places-london-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-london/thirsty-places-london-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-new-york",
@@ -96,7 +232,24 @@
     "date": "2026-11-12",
     "minutes": 8,
     "cover": "assets/articles/thirsty-places-new-york/thirsty-places-new-york-hero.jpg",
-    "url": "articles/thirsty-places-new-york/"
+    "url": "articles/thirsty-places-new-york/",
+    "number": "90%",
+    "subject": "of New York City's drinking water reaches the tap without being filtered, about 3.8 billion litres a day in all, kept clean by protecting the land it falls on in the Catskill mountains up to 200 kilometres away",
+    "hero": {
+      "src": "assets/articles/thirsty-places-new-york/thirsty-places-new-york-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-new-york/thirsty-places-new-york-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-new-york/thirsty-places-new-york-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-riyadh",
@@ -107,7 +260,24 @@
     "date": "2026-11-12",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-riyadh/thirsty-places-riyadh-hero.jpg",
-    "url": "articles/thirsty-places-riyadh/"
+    "url": "articles/thirsty-places-riyadh/",
+    "number": "470 km",
+    "subject": "the length of the pipeline that carries desalinated seawater from the Gulf coast to Riyadh, lifting it nearly 700 metres on the way, to a city that gets about 100 millimetres of rain a year and has no river",
+    "hero": {
+      "src": "assets/articles/thirsty-places-riyadh/thirsty-places-riyadh-hero.jpg",
+      "w": 1800,
+      "h": 1012,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-riyadh/thirsty-places-riyadh-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-riyadh/thirsty-places-riyadh-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "myth-eight-glasses-a-day",
@@ -118,7 +288,24 @@
     "date": "2026-10-09",
     "minutes": 7,
     "cover": "assets/articles/myth-eight-glasses-a-day/myth-eight-glasses-a-day-hero.jpg",
-    "url": "articles/myth-eight-glasses-a-day/"
+    "url": "articles/myth-eight-glasses-a-day/",
+    "number": "2.5 L",
+    "subject": "of water a day, the figure a 1945 American nutrition board gave as a rough total for an adult, in a sentence whose second half said that most of it is already in the food, and which became eight glasses of water by losing that half",
+    "hero": {
+      "src": "assets/articles/myth-eight-glasses-a-day/myth-eight-glasses-a-day-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/myth-eight-glasses-a-day/myth-eight-glasses-a-day-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/myth-eight-glasses-a-day/myth-eight-glasses-a-day-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-e-coli",
@@ -129,7 +316,24 @@
     "date": "2026-10-09",
     "minutes": 7,
     "cover": "assets/articles/plain-water-e-coli/plain-water-e-coli-hero.jpg",
-    "url": "articles/plain-water-e-coli/"
+    "url": "articles/plain-water-e-coli/",
+    "number": "0 per 100 mL",
+    "subject": "the limit for E. coli in drinking water on the World Health Organization's guideline and nearly every national standard, because the bacterium lives only in the gut of warm blooded animals and a single one in the sample means faeces reached the water",
+    "hero": {
+      "src": "assets/articles/plain-water-e-coli/plain-water-e-coli-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-e-coli/plain-water-e-coli-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-e-coli/plain-water-e-coli-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-mercury",
@@ -140,7 +344,24 @@
     "date": "2026-10-09",
     "minutes": 7,
     "cover": "assets/articles/plain-water-mercury/plain-water-mercury-hero.jpg",
-    "url": "articles/plain-water-mercury/"
+    "url": "articles/plain-water-mercury/",
+    "number": "1 million",
+    "subject": "times, roughly, the concentration of mercury in a large predatory fish compared with the water it swims in, because bacteria in sediment turn the metal into methylmercury and every link of the food chain keeps it",
+    "hero": {
+      "src": "assets/articles/plain-water-mercury/plain-water-mercury-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-mercury/plain-water-mercury-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-mercury/plain-water-mercury-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-dates",
@@ -151,7 +372,24 @@
     "date": "2026-10-09",
     "minutes": 7,
     "cover": "assets/articles/thirsty-dates/thirsty-dates-hero.jpg",
-    "url": "articles/thirsty-dates/"
+    "url": "articles/thirsty-dates/",
+    "number": "2,300 L",
+    "subject": "of water for a kilogram of dates on the Water Footprint Network standard, more than half of it irrigation water pumped from wells and aquifers, the highest blue water share of any major fruit",
+    "hero": {
+      "src": "assets/articles/thirsty-dates/thirsty-dates-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-dates/thirsty-dates-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-dates/thirsty-dates-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-aluminium",
@@ -162,7 +400,24 @@
     "date": "2026-10-09",
     "minutes": 8,
     "cover": "assets/articles/thirsty-industries-aluminium/thirsty-industries-aluminium-hero.jpg",
-    "url": "articles/thirsty-industries-aluminium/"
+    "url": "articles/thirsty-industries-aluminium/",
+    "number": "1.5 tonnes",
+    "subject": "of red mud, the caustic waste of the Bayer process, left behind for every tonne of aluminium made from bauxite, stored wet behind dams that have broken, in a stock that has passed four billion tonnes worldwide",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-aluminium/thirsty-industries-aluminium-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-aluminium/thirsty-industries-aluminium-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-aluminium/thirsty-industries-aluminium-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-golf-courses",
@@ -173,7 +428,24 @@
     "date": "2026-10-09",
     "minutes": 7,
     "cover": "assets/articles/thirsty-industries-golf-courses/thirsty-industries-golf-courses-hero.jpg",
-    "url": "articles/thirsty-industries-golf-courses/"
+    "url": "articles/thirsty-industries-golf-courses/",
+    "number": "1 million",
+    "subject": "gallons a day, about 3,800 cubic metres, for a single golf course in the Coachella Valley of California in summer, on the valley's own figures, which is the daily water of a town of ten thousand people spread on fifty hectares of grass",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-golf-courses/thirsty-industries-golf-courses-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-golf-courses/thirsty-industries-golf-courses-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-golf-courses/thirsty-industries-golf-courses-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-maize",
@@ -184,7 +456,24 @@
     "date": "2026-10-09",
     "minutes": 8,
     "cover": "assets/articles/thirsty-maize/thirsty-maize-hero.jpg",
-    "url": "articles/thirsty-maize/"
+    "url": "articles/thirsty-maize/",
+    "number": "1,200 L",
+    "subject": "of water for a kilogram of maize, the global average on the Water Footprint Network standard, most of it rain on the Corn Belt of the United States and the plains of China and Brazil, with the polluted share larger than for any other grain",
+    "hero": {
+      "src": "assets/articles/thirsty-maize/thirsty-maize-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-maize/thirsty-maize-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-maize/thirsty-maize-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-delhi",
@@ -195,7 +484,24 @@
     "date": "2026-10-09",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-delhi/thirsty-places-delhi-hero.jpg",
-    "url": "articles/thirsty-places-delhi/"
+    "url": "articles/thirsty-places-delhi/",
+    "number": "22 km",
+    "subject": "of the Yamuna's length through Delhi, about two percent of the river, that receives most of its pollution load, so that the river which enters the city as a water source leaves it as a drain that foams at the barrage",
+    "hero": {
+      "src": "assets/articles/thirsty-places-delhi/thirsty-places-delhi-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-delhi/thirsty-places-delhi-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-delhi/thirsty-places-delhi-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-monterrey",
@@ -206,7 +512,24 @@
     "date": "2026-10-09",
     "minutes": 8,
     "cover": "assets/articles/thirsty-places-monterrey/thirsty-places-monterrey-hero.jpg",
-    "url": "articles/thirsty-places-monterrey/"
+    "url": "articles/thirsty-places-monterrey/",
+    "number": "6 hours",
+    "subject": "a day of water, from four to ten in the morning, for about five million people in Monterrey from June 2022, after the Cerro Prieto dam ran empty and La Boca fell to a tenth, in a city that brews a large share of Mexico's beer",
+    "hero": {
+      "src": "assets/articles/thirsty-places-monterrey/thirsty-places-monterrey-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-monterrey/thirsty-places-monterrey-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-monterrey/thirsty-places-monterrey-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-tokyo",
@@ -217,7 +540,24 @@
     "date": "2026-10-09",
     "minutes": 8,
     "cover": "assets/articles/thirsty-places-tokyo/thirsty-places-tokyo-hero.jpg",
-    "url": "articles/thirsty-places-tokyo/"
+    "url": "articles/thirsty-places-tokyo/",
+    "number": "3%",
+    "subject": "of the water Tokyo's waterworks puts into its pipes is lost to leaks, down from about a fifth in the 1950s, the lowest figure of any large city and about a seventh of London's, achieved by replacing the mains and finding the leaks by sound",
+    "hero": {
+      "src": "assets/articles/thirsty-places-tokyo/thirsty-places-tokyo-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-tokyo/thirsty-places-tokyo-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-tokyo/thirsty-places-tokyo-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "myth-chlorine-is-dangerous",
@@ -228,7 +568,24 @@
     "date": "2026-10-02",
     "minutes": 7,
     "cover": "assets/articles/myth-chlorine-is-dangerous/myth-chlorine-is-dangerous-hero.jpg",
-    "url": "articles/myth-chlorine-is-dangerous/"
+    "url": "articles/myth-chlorine-is-dangerous/",
+    "number": "5 mg/L",
+    "subject": "the chlorine concentration the World Health Organization sets as safe to drink for a lifetime, about ten times what a tap usually carries, which is a few tenths of a milligram a litre, enough to kill what is in the pipe and not enough to do anything to the person drinking it",
+    "hero": {
+      "src": "assets/articles/myth-chlorine-is-dangerous/myth-chlorine-is-dangerous-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/myth-chlorine-is-dangerous/myth-chlorine-is-dangerous-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/myth-chlorine-is-dangerous/myth-chlorine-is-dangerous-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-septic-tanks",
@@ -239,7 +596,24 @@
     "date": "2026-10-02",
     "minutes": 7,
     "cover": "assets/articles/plain-water-septic-tanks/plain-water-septic-tanks-hero.jpg",
-    "url": "articles/plain-water-septic-tanks/"
+    "url": "articles/plain-water-septic-tanks/",
+    "number": "2 days",
+    "subject": "the time the water from a house spends in its septic tank before it seeps into the ground, which removes about a third of the organic load; the soil under the drain field does the rest, if it can",
+    "hero": {
+      "src": "assets/articles/plain-water-septic-tanks/plain-water-septic-tanks-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-septic-tanks/plain-water-septic-tanks-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-septic-tanks/plain-water-septic-tanks-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-turbidity",
@@ -250,7 +624,24 @@
     "date": "2026-10-02",
     "minutes": 8,
     "cover": "assets/articles/plain-water-turbidity/plain-water-turbidity-hero.jpg",
-    "url": "articles/plain-water-turbidity/"
+    "url": "articles/plain-water-turbidity/",
+    "number": "0.3 NTU",
+    "subject": "the turbidity a water works in the United States must hold its filtered water below, in nearly every sample, a cloudiness no eye can see, because the particles that make the cloud are what shelter the parasites chlorine cannot kill",
+    "hero": {
+      "src": "assets/articles/plain-water-turbidity/plain-water-turbidity-hero.jpg",
+      "w": 1800,
+      "h": 1196,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-turbidity/plain-water-turbidity-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-turbidity/plain-water-turbidity-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-banana",
@@ -261,7 +652,24 @@
     "date": "2026-10-02",
     "minutes": 7,
     "cover": "assets/articles/thirsty-banana/thirsty-banana-hero.jpg",
-    "url": "articles/thirsty-banana/"
+    "url": "articles/thirsty-banana/",
+    "number": "100 L",
+    "subject": "of water for one banana, about 790 litres a kilogram, counted as rain, irrigation and polluted water on the Water Footprint Network standard, most of it rain on the plantations of Ecuador, the Philippines and Central America",
+    "hero": {
+      "src": "assets/articles/thirsty-banana/thirsty-banana-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-banana/thirsty-banana-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-banana/thirsty-banana-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-hospitals",
@@ -272,7 +680,24 @@
     "date": "2026-10-02",
     "minutes": 8,
     "cover": "assets/articles/thirsty-industries-hospitals/thirsty-industries-hospitals-hero.jpg",
-    "url": "articles/thirsty-industries-hospitals/"
+    "url": "articles/thirsty-industries-hospitals/",
+    "number": "500 L",
+    "subject": "of water per bed per day, roughly, in a hospital in a rich country, with the busiest sites at a thousand or more, against a minimum the WHO sets at about 50 litres per inpatient for a facility anywhere",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-hospitals/thirsty-industries-hospitals-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-hospitals/thirsty-industries-hospitals-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-hospitals/thirsty-industries-hospitals-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-irrigation",
@@ -283,7 +708,24 @@
     "date": "2026-10-02",
     "minutes": 8,
     "cover": "assets/articles/thirsty-industries-irrigation/thirsty-industries-irrigation-hero.jpg",
-    "url": "articles/thirsty-industries-irrigation/"
+    "url": "articles/thirsty-industries-irrigation/",
+    "number": "70%",
+    "subject": "of the world's freshwater withdrawals go to irrigating crops, about 2,700 cubic kilometres a year on the FAO count, against about 19 percent for industry and 11 percent for cities",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-irrigation/thirsty-industries-irrigation-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-irrigation/thirsty-industries-irrigation-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-irrigation/thirsty-industries-irrigation-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-bogota",
@@ -294,7 +736,24 @@
     "date": "2026-10-02",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-bogota/thirsty-places-bogota-hero.jpg",
-    "url": "articles/thirsty-places-bogota/"
+    "url": "articles/thirsty-places-bogota/",
+    "number": "1 year",
+    "subject": "of water rationing in Bogotá, from April 2024 to April 2025, each district cut off for 24 hours in turn, after the Chingaza reservoirs that supply seven tenths of the city fell to about 16 percent in a drought",
+    "hero": {
+      "src": "assets/articles/thirsty-places-bogota/thirsty-places-bogota-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-bogota/thirsty-places-bogota-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-bogota/thirsty-places-bogota-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-dubai",
@@ -305,7 +764,24 @@
     "date": "2026-10-02",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-dubai/thirsty-places-dubai-hero.jpg",
-    "url": "articles/thirsty-places-dubai/"
+    "url": "articles/thirsty-places-dubai/",
+    "number": "99%",
+    "subject": "of Dubai's drinking water is desalinated seawater, more than two million cubic metres a day from the plants at Jebel Ali, in a city that gets about a hundred millimetres of rain a year and has no river",
+    "hero": {
+      "src": "assets/articles/thirsty-places-dubai/thirsty-places-dubai-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-dubai/thirsty-places-dubai-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-dubai/thirsty-places-dubai-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-montevideo",
@@ -316,7 +792,24 @@
     "date": "2026-10-02",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-montevideo/thirsty-places-montevideo-hero.jpg",
-    "url": "articles/thirsty-places-montevideo/"
+    "url": "articles/thirsty-places-montevideo/",
+    "number": "440 mg/L",
+    "subject": "of sodium, the limit the Uruguayan health ministry allowed in Montevideo's tap water in 2023, more than double the usual 200, so that the utility could stretch the last of the Paso Severino reservoir with brackish water from the Río de la Plata",
+    "hero": {
+      "src": "assets/articles/thirsty-places-montevideo/thirsty-places-montevideo-hero.jpg",
+      "w": 1800,
+      "h": 1307,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-montevideo/thirsty-places-montevideo-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-montevideo/thirsty-places-montevideo-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-strawberries",
@@ -327,7 +820,24 @@
     "date": "2026-10-02",
     "minutes": 7,
     "cover": "assets/articles/thirsty-strawberries/thirsty-strawberries-hero.jpg",
-    "url": "articles/thirsty-strawberries/"
+    "url": "articles/thirsty-strawberries/",
+    "number": "140 L",
+    "subject": "of water for a punnet of strawberries, about 350 litres a kilogram on the Water Footprint Network standard, with a far larger irrigated share than most fruit because the plant is shallow rooted and grown out of season under plastic",
+    "hero": {
+      "src": "assets/articles/thirsty-strawberries/thirsty-strawberries-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-strawberries/thirsty-strawberries-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-strawberries/thirsty-strawberries-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "myth-pool-vs-lawn",
@@ -338,7 +848,24 @@
     "date": "2026-09-26",
     "minutes": 7,
     "cover": "assets/articles/myth-pool-vs-lawn/myth-pool-vs-lawn-hero.jpg",
-    "url": "articles/myth-pool-vs-lawn/"
+    "url": "articles/myth-pool-vs-lawn/",
+    "number": "1.5 m",
+    "subject": "of water a year evaporated from the surface of an uncovered pool in a hot dry climate, against about 1.5 to 2 metres a year sprayed on a lawn of the same area to keep it green",
+    "hero": {
+      "src": "assets/articles/myth-pool-vs-lawn/myth-pool-vs-lawn-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/myth-pool-vs-lawn/myth-pool-vs-lawn-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/myth-pool-vs-lawn/myth-pool-vs-lawn-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-ballast-water",
@@ -349,7 +876,24 @@
     "date": "2026-09-26",
     "minutes": 7,
     "cover": "assets/articles/plain-water-ballast-water/plain-water-ballast-water-hero.jpg",
-    "url": "articles/plain-water-ballast-water/"
+    "url": "articles/plain-water-ballast-water/",
+    "number": "5 billion",
+    "subject": "tonnes of ballast water moved between the world's ports each year, carrying by one estimate seven thousand species on any given day, now required to be treated before discharge under a convention that took thirteen years to come into force",
+    "hero": {
+      "src": "assets/articles/plain-water-ballast-water/plain-water-ballast-water-hero.jpg",
+      "w": 1800,
+      "h": 1198,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-ballast-water/plain-water-ballast-water-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-ballast-water/plain-water-ballast-water-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-rainwater-harvesting",
@@ -360,7 +904,24 @@
     "date": "2026-09-26",
     "minutes": 7,
     "cover": "assets/articles/plain-water-rainwater-harvesting/plain-water-rainwater-harvesting-hero.jpg",
-    "url": "articles/plain-water-rainwater-harvesting/"
+    "url": "articles/plain-water-rainwater-harvesting/",
+    "number": "48,000 L",
+    "subject": "of rain a year off a hundred square metre roof in a place with six hundred millimetres of rainfall, after the losses, which is close to the whole indoor use of a careful household",
+    "hero": {
+      "src": "assets/articles/plain-water-rainwater-harvesting/plain-water-rainwater-harvesting-hero.jpg",
+      "w": 1800,
+      "h": 1131,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-rainwater-harvesting/plain-water-rainwater-harvesting-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-rainwater-harvesting/plain-water-rainwater-harvesting-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-car-washes",
@@ -371,7 +932,24 @@
     "date": "2026-09-26",
     "minutes": 7,
     "cover": "assets/articles/thirsty-industries-car-washes/thirsty-industries-car-washes-hero.jpg",
-    "url": "articles/thirsty-industries-car-washes/"
+    "url": "articles/thirsty-industries-car-washes/",
+    "number": "150 L",
+    "subject": "of fresh water for one car in a modern commercial wash with a reclaim system, against 300 to 500 from a hose on the drive, with the difference going down a storm drain to the river",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-car-washes/thirsty-industries-car-washes-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-car-washes/thirsty-industries-car-washes-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-car-washes/thirsty-industries-car-washes-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-ski-resorts",
@@ -382,7 +960,24 @@
     "date": "2026-09-26",
     "minutes": 7,
     "cover": "assets/articles/thirsty-industries-ski-resorts/thirsty-industries-ski-resorts-hero.jpg",
-    "url": "articles/thirsty-industries-ski-resorts/"
+    "url": "articles/thirsty-industries-ski-resorts/",
+    "number": "90%",
+    "subject": "the share of Italy's pistes covered by artificial snow, with Austria near 70 and Switzerland over half, from water pumped from mountain reservoirs on cold nights",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-ski-resorts/thirsty-industries-ski-resorts-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-ski-resorts/thirsty-industries-ski-resorts-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-ski-resorts/thirsty-industries-ski-resorts-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-pasta",
@@ -393,7 +988,24 @@
     "date": "2026-09-26",
     "minutes": 7,
     "cover": "assets/articles/thirsty-pasta/thirsty-pasta-hero.jpg",
-    "url": "articles/thirsty-pasta/"
+    "url": "articles/thirsty-pasta/",
+    "number": "1,850 L",
+    "subject": "of water for one kilogram of dry pasta, almost all of it rain on durum wheat, plus about ten litres in the pot, which is the one part of the footprint the cook controls",
+    "hero": {
+      "src": "assets/articles/thirsty-pasta/thirsty-pasta-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-pasta/thirsty-pasta-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-pasta/thirsty-pasta-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-amman",
@@ -404,7 +1016,24 @@
     "date": "2026-09-26",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-amman/thirsty-places-amman-hero.jpg",
-    "url": "articles/thirsty-places-amman/"
+    "url": "articles/thirsty-places-amman/",
+    "number": "1 day",
+    "subject": "a week, the number of days a household in Amman receives mains water, by a rota that has been the city's system since the 1980s, with a tank on every roof to hold the delivery",
+    "hero": {
+      "src": "assets/articles/thirsty-places-amman/thirsty-places-amman-hero.jpg",
+      "w": 1800,
+      "h": 1075,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-amman/thirsty-places-amman-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-amman/thirsty-places-amman-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-kathmandu",
@@ -415,7 +1044,24 @@
     "date": "2026-09-26",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-kathmandu/thirsty-places-kathmandu-hero.jpg",
-    "url": "articles/thirsty-places-kathmandu/"
+    "url": "articles/thirsty-places-kathmandu/",
+    "number": "26 km",
+    "subject": "the length of the tunnel from the Melamchi river to the Kathmandu valley, begun in 1998, finished in 2021, and blocked by a flood the same summer",
+    "hero": {
+      "src": "assets/articles/thirsty-places-kathmandu/thirsty-places-kathmandu-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-kathmandu/thirsty-places-kathmandu-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-kathmandu/thirsty-places-kathmandu-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-los-angeles",
@@ -426,7 +1072,24 @@
     "date": "2026-09-26",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-los-angeles/thirsty-places-los-angeles-hero.jpg",
-    "url": "articles/thirsty-places-los-angeles/"
+    "url": "articles/thirsty-places-los-angeles/",
+    "number": "375 km",
+    "subject": "the length of the Los Angeles Aqueduct from the Owens valley, opened in 1913, which made the city possible and emptied a lake",
+    "hero": {
+      "src": "assets/articles/thirsty-places-los-angeles/thirsty-places-los-angeles-hero.jpg",
+      "w": 1800,
+      "h": 1121,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-los-angeles/thirsty-places-los-angeles-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-los-angeles/thirsty-places-los-angeles-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-roses",
@@ -437,7 +1100,24 @@
     "date": "2026-09-26",
     "minutes": 7,
     "cover": "assets/articles/thirsty-roses/thirsty-roses-hero.jpg",
-    "url": "articles/thirsty-roses/"
+    "url": "articles/thirsty-roses/",
+    "number": "10 L",
+    "subject": "of water for one rose stem from a farm on Lake Naivasha in Kenya, which grows about a third of the roses sold in Europe, drawn from a lake that has fallen by metres and risen again with the rain",
+    "hero": {
+      "src": "assets/articles/thirsty-roses/thirsty-roses-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-roses/thirsty-roses-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-roses/thirsty-roses-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "myth-reboiling-water",
@@ -448,7 +1128,24 @@
     "date": "2026-09-25",
     "minutes": 7,
     "cover": "assets/articles/myth-reboiling-water/myth-reboiling-water-hero.jpg",
-    "url": "articles/myth-reboiling-water/"
+    "url": "articles/myth-reboiling-water/",
+    "number": "5%",
+    "subject": "of the water in a full kettle lost to steam in one boil, which raises whatever is dissolved in the rest by about the same, against limits set with a margin of a hundredfold",
+    "hero": {
+      "src": "assets/articles/myth-reboiling-water/myth-reboiling-water-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/myth-reboiling-water/myth-reboiling-water-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/myth-reboiling-water/myth-reboiling-water-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-private-wells",
@@ -459,7 +1156,24 @@
     "date": "2026-09-25",
     "minutes": 7,
     "cover": "assets/articles/plain-water-private-wells/plain-water-private-wells-hero.jpg",
-    "url": "articles/plain-water-private-wells/"
+    "url": "articles/plain-water-private-wells/",
+    "number": "43 million",
+    "subject": "people in the United States who drink from a private well outside the reach of the drinking water law, of whom about one in five is drinking water above a health limit for something, most often without knowing",
+    "hero": {
+      "src": "assets/articles/plain-water-private-wells/plain-water-private-wells-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-private-wells/plain-water-private-wells-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-private-wells/plain-water-private-wells-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-water-meters",
@@ -470,7 +1184,24 @@
     "date": "2026-09-25",
     "minutes": 7,
     "cover": "assets/articles/plain-water-water-meters/plain-water-water-meters-hero.jpg",
-    "url": "articles/plain-water-water-meters/"
+    "url": "articles/plain-water-water-meters/",
+    "number": "15%",
+    "subject": "the fall in a household's water use after a meter is fitted, in the English trials and the national rollout since, and about the share of leakage that is on the customer's side of the meter",
+    "hero": {
+      "src": "assets/articles/plain-water-water-meters/plain-water-water-meters-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-water-meters/plain-water-water-meters-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-water-meters/plain-water-water-meters-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-bottled-water-plants",
@@ -481,7 +1212,24 @@
     "date": "2026-09-25",
     "minutes": 7,
     "cover": "assets/articles/thirsty-industries-bottled-water-plants/thirsty-industries-bottled-water-plants-hero.jpg",
-    "url": "articles/thirsty-industries-bottled-water-plants/"
+    "url": "articles/thirsty-industries-bottled-water-plants/",
+    "number": "$200",
+    "subject": "the annual fee that the state of Michigan charged a bottling company for a permit to pump up to two million litres a day from a spring for sale, which became the price the argument was about",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-bottled-water-plants/thirsty-industries-bottled-water-plants-hero.jpg",
+      "w": 1800,
+      "h": 1012,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-bottled-water-plants/thirsty-industries-bottled-water-plants-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-bottled-water-plants/thirsty-industries-bottled-water-plants-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-breweries",
@@ -492,7 +1240,24 @@
     "date": "2026-09-25",
     "minutes": 7,
     "cover": "assets/articles/thirsty-industries-breweries/thirsty-industries-breweries-hero.jpg",
-    "url": "articles/thirsty-industries-breweries/"
+    "url": "articles/thirsty-industries-breweries/",
+    "number": "3 L",
+    "subject": "of water used in a brewery for every litre of beer, against about 300 in the barley and hops, and 76 percent of a city's voters saying no to a plant that wanted twenty million litres a day",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-breweries/thirsty-industries-breweries-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-breweries/thirsty-industries-breweries-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-breweries/thirsty-industries-breweries-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-olive-oil",
@@ -503,7 +1268,24 @@
     "date": "2026-09-25",
     "minutes": 7,
     "cover": "assets/articles/thirsty-olive-oil/thirsty-olive-oil-hero.jpg",
-    "url": "articles/thirsty-olive-oil/"
+    "url": "articles/thirsty-olive-oil/",
+    "number": "14,500 L",
+    "subject": "of water for one kilogram of olive oil, global average, against about 6,800 for sunflower oil, with the share drawn from rivers and wells rising as the groves are irrigated",
+    "hero": {
+      "src": "assets/articles/thirsty-olive-oil/thirsty-olive-oil-hero.jpg",
+      "w": 1800,
+      "h": 1199,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-olive-oil/thirsty-olive-oil-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-olive-oil/thirsty-olive-oil-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-lahore",
@@ -514,7 +1296,24 @@
     "date": "2026-09-25",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-lahore/thirsty-places-lahore-hero.jpg",
-    "url": "articles/thirsty-places-lahore/"
+    "url": "articles/thirsty-places-lahore/",
+    "number": "100%",
+    "subject": "of Lahore's water pumped from the ground beneath it, from more than five hundred deep wells, in a city whose river was allocated to India in 1960",
+    "hero": {
+      "src": "assets/articles/thirsty-places-lahore/thirsty-places-lahore-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-lahore/thirsty-places-lahore-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-lahore/thirsty-places-lahore-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-manila",
@@ -525,7 +1324,24 @@
     "date": "2026-09-25",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-manila/thirsty-places-manila-hero.jpg",
-    "url": "articles/thirsty-places-manila/"
+    "url": "articles/thirsty-places-manila/",
+    "number": "97%",
+    "subject": "of Metro Manila's water from a single reservoir, the Angat dam in the mountains north east of the city, which a dry year can take to a level where the city is rationed by rota",
+    "hero": {
+      "src": "assets/articles/thirsty-places-manila/thirsty-places-manila-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-manila/thirsty-places-manila-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-manila/thirsty-places-manila-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-santiago",
@@ -536,7 +1352,24 @@
     "date": "2026-09-25",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-santiago/thirsty-places-santiago-hero.jpg",
-    "url": "articles/thirsty-places-santiago/"
+    "url": "articles/thirsty-places-santiago/",
+    "number": "13 years",
+    "subject": "of drought in central Chile since 2010, the longest in the country's record, with the snowpack that feeds Santiago's rivers a fraction of what it was",
+    "hero": {
+      "src": "assets/articles/thirsty-places-santiago/thirsty-places-santiago-hero.jpg",
+      "w": 1800,
+      "h": 1011,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-santiago/thirsty-places-santiago-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-santiago/thirsty-places-santiago-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-soy",
@@ -547,7 +1380,24 @@
     "date": "2026-09-25",
     "minutes": 7,
     "cover": "assets/articles/thirsty-soy/thirsty-soy-hero.jpg",
-    "url": "articles/thirsty-soy/"
+    "url": "articles/thirsty-soy/",
+    "number": "2,100 L",
+    "subject": "of water for one kilogram of soybeans, global average, of which about three quarters of the crop goes to feed pigs, chickens and fish rather than people",
+    "hero": {
+      "src": "assets/articles/thirsty-soy/thirsty-soy-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-soy/thirsty-soy-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-soy/thirsty-soy-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "myth-hot-tap",
@@ -558,7 +1408,24 @@
     "date": "2026-09-24",
     "minutes": 7,
     "cover": "assets/articles/myth-hot-tap/myth-hot-tap-hero.jpg",
-    "url": "articles/myth-hot-tap/"
+    "url": "articles/myth-hot-tap/",
+    "number": "60 °C",
+    "subject": "the temperature a hot water tank should be kept at, high enough to kill Legionella and to dissolve metal from the pipes faster than cold water does",
+    "hero": {
+      "src": "assets/articles/myth-hot-tap/myth-hot-tap-hero.jpg",
+      "w": 1800,
+      "h": 1352,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/myth-hot-tap/myth-hot-tap-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/myth-hot-tap/myth-hot-tap-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-chlorine-byproducts",
@@ -569,7 +1436,24 @@
     "date": "2026-09-24",
     "minutes": 7,
     "cover": "assets/articles/plain-water-chlorine-byproducts/plain-water-chlorine-byproducts-hero.jpg",
-    "url": "articles/plain-water-chlorine-byproducts/"
+    "url": "articles/plain-water-chlorine-byproducts/",
+    "number": "100 µg/L",
+    "subject": "the limit for trihalomethanes in drinking water in Europe, and 80 in the United States, for compounds that chlorine makes from the leaf litter in a river",
+    "hero": {
+      "src": "assets/articles/plain-water-chlorine-byproducts/plain-water-chlorine-byproducts-hero.jpg",
+      "w": 1800,
+      "h": 1201,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-chlorine-byproducts/plain-water-chlorine-byproducts-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-chlorine-byproducts/plain-water-chlorine-byproducts-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-groundwater",
@@ -580,7 +1464,24 @@
     "date": "2026-09-24",
     "minutes": 7,
     "cover": "assets/articles/plain-water-groundwater/plain-water-groundwater-hero.jpg",
-    "url": "articles/plain-water-groundwater/"
+    "url": "articles/plain-water-groundwater/",
+    "number": "1,000 km³",
+    "subject": "of groundwater pumped in the world each year, about a third of all the fresh water used, of which something like a fifth is never replaced",
+    "hero": {
+      "src": "assets/articles/plain-water-groundwater/plain-water-groundwater-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-groundwater/plain-water-groundwater-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-groundwater/plain-water-groundwater-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-hotels",
@@ -591,7 +1492,24 @@
     "date": "2026-09-24",
     "minutes": 7,
     "cover": "assets/articles/thirsty-industries-hotels/thirsty-industries-hotels-hero.jpg",
-    "url": "articles/thirsty-industries-hotels/"
+    "url": "articles/thirsty-industries-hotels/",
+    "number": "300 L",
+    "subject": "a night for a guest in an ordinary hotel, and up to 2,000 in a resort with pools, gardens and a golf course, against about 150 for a resident of the same coast",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-hotels/thirsty-industries-hotels-hero.jpg",
+      "w": 1800,
+      "h": 1013,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-hotels/thirsty-industries-hotels-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-hotels/thirsty-industries-hotels-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-slaughterhouses",
@@ -602,7 +1520,24 @@
     "date": "2026-09-24",
     "minutes": 7,
     "cover": "assets/articles/thirsty-industries-slaughterhouses/thirsty-industries-slaughterhouses-hero.jpg",
-    "url": "articles/thirsty-industries-slaughterhouses/"
+    "url": "articles/thirsty-industries-slaughterhouses/",
+    "number": "10 m³",
+    "subject": "of water for every tonne of carcass in a cattle or pig slaughterhouse, and about 20 litres for every chicken, most of it washing and most of it sent out as an effluent stronger than sewage",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-slaughterhouses/thirsty-industries-slaughterhouses-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-slaughterhouses/thirsty-industries-slaughterhouses-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-slaughterhouses/thirsty-industries-slaughterhouses-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-orange-juice",
@@ -613,7 +1548,24 @@
     "date": "2026-09-24",
     "minutes": 7,
     "cover": "assets/articles/thirsty-orange-juice/thirsty-orange-juice-hero.jpg",
-    "url": "articles/thirsty-orange-juice/"
+    "url": "articles/thirsty-orange-juice/",
+    "number": "1,000 L",
+    "subject": "of water for one litre of orange juice, about two hundred for a glass, against about 560 for a kilogram of the fruit it was squeezed from",
+    "hero": {
+      "src": "assets/articles/thirsty-orange-juice/thirsty-orange-juice-hero.jpg",
+      "w": 1800,
+      "h": 1391,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-orange-juice/thirsty-orange-juice-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-orange-juice/thirsty-orange-juice-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-athens",
@@ -624,7 +1576,24 @@
     "date": "2026-09-24",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-athens/thirsty-places-athens-hero.jpg",
-    "url": "articles/thirsty-places-athens/"
+    "url": "articles/thirsty-places-athens/",
+    "number": "200 km",
+    "subject": "the length of the aqueduct from the Mornos reservoir in the mountains of central Greece to Athens, the longest in Europe, and the reason the city has water at all",
+    "hero": {
+      "src": "assets/articles/thirsty-places-athens/thirsty-places-athens-hero.jpg",
+      "w": 1800,
+      "h": 1201,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-athens/thirsty-places-athens-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-athens/thirsty-places-athens-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-dhaka",
@@ -635,7 +1604,24 @@
     "date": "2026-09-24",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-dhaka/thirsty-places-dhaka-hero.jpg",
-    "url": "articles/thirsty-places-dhaka/"
+    "url": "articles/thirsty-places-dhaka/",
+    "number": "3 m",
+    "subject": "a year, the rate at which Dhaka's water table has fallen under a city that pumps most of its water from the ground beneath it",
+    "hero": {
+      "src": "assets/articles/thirsty-places-dhaka/thirsty-places-dhaka-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-dhaka/thirsty-places-dhaka-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-dhaka/thirsty-places-dhaka-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-johannesburg",
@@ -646,7 +1632,24 @@
     "date": "2026-09-24",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-johannesburg/thirsty-places-johannesburg-hero.jpg",
-    "url": "articles/thirsty-places-johannesburg/"
+    "url": "articles/thirsty-places-johannesburg/",
+    "number": "300 m",
+    "subject": "the height Johannesburg's water is pumped, from the Vaal river to a city built on a ridge with no river of its own",
+    "hero": {
+      "src": "assets/articles/thirsty-places-johannesburg/thirsty-places-johannesburg-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-johannesburg/thirsty-places-johannesburg-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-johannesburg/thirsty-places-johannesburg-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-salmon",
@@ -657,7 +1660,24 @@
     "date": "2026-09-24",
     "minutes": 7,
     "cover": "assets/articles/thirsty-salmon/thirsty-salmon-hero.jpg",
-    "url": "articles/thirsty-salmon/"
+    "url": "articles/thirsty-salmon/",
+    "number": "2,000 L",
+    "subject": "of water, roughly, in a kilogram of farmed salmon, nearly all of it in the crops that went into the feed, with the fish itself swimming in water that is counted at nothing",
+    "hero": {
+      "src": "assets/articles/thirsty-salmon/thirsty-salmon-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-salmon/thirsty-salmon-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-salmon/thirsty-salmon-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "myth-filter-jugs",
@@ -668,7 +1688,24 @@
     "date": "2026-09-23",
     "minutes": 7,
     "cover": "assets/articles/myth-filter-jugs/myth-filter-jugs-hero.jpg",
-    "url": "articles/myth-filter-jugs/"
+    "url": "articles/myth-filter-jugs/",
+    "number": "4 weeks",
+    "subject": "the life of a jug filter cartridge before the manufacturer says to change it, and about how long it takes for the carbon inside to become a home for bacteria",
+    "hero": {
+      "src": "assets/articles/myth-filter-jugs/myth-filter-jugs-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/myth-filter-jugs/myth-filter-jugs-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/myth-filter-jugs/myth-filter-jugs-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-storm-overflows",
@@ -679,7 +1716,24 @@
     "date": "2026-09-23",
     "minutes": 7,
     "cover": "assets/articles/plain-water-storm-overflows/plain-water-storm-overflows-hero.jpg",
-    "url": "articles/plain-water-storm-overflows/"
+    "url": "articles/plain-water-storm-overflows/",
+    "number": "3.6 million",
+    "subject": "hours of sewage spilling from storm overflows into the rivers and seas of England in 2023, from about 14,000 overflow points, nearly all of them monitored for the first time",
+    "hero": {
+      "src": "assets/articles/plain-water-storm-overflows/plain-water-storm-overflows-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-storm-overflows/plain-water-storm-overflows-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-storm-overflows/plain-water-storm-overflows-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-cannabis",
@@ -690,7 +1744,24 @@
     "date": "2026-09-23",
     "minutes": 7,
     "cover": "assets/articles/thirsty-cannabis/thirsty-cannabis-hero.jpg",
-    "url": "articles/thirsty-cannabis/"
+    "url": "articles/thirsty-cannabis/",
+    "number": "22 L",
+    "subject": "a day for one outdoor cannabis plant at the height of a California summer, about twice a wine grape vine on the same hillside",
+    "hero": {
+      "src": "assets/articles/thirsty-cannabis/thirsty-cannabis-hero.jpg",
+      "w": 1800,
+      "h": 1197,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-cannabis/thirsty-cannabis-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-cannabis/thirsty-cannabis-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-ammonia",
@@ -701,7 +1772,24 @@
     "date": "2026-09-23",
     "minutes": 7,
     "cover": "assets/articles/thirsty-industries-ammonia/thirsty-industries-ammonia-hero.jpg",
-    "url": "articles/thirsty-industries-ammonia/"
+    "url": "articles/thirsty-industries-ammonia/",
+    "number": "180 Mt",
+    "subject": "of ammonia made in the world each year, about a tonne of water in each as an ingredient and many more as cooling, feeding half the people alive",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-ammonia/thirsty-industries-ammonia-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-ammonia/thirsty-industries-ammonia-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-ammonia/thirsty-industries-ammonia-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-oil-and-gas",
@@ -712,7 +1800,24 @@
     "date": "2026-09-23",
     "minutes": 7,
     "cover": "assets/articles/thirsty-industries-oil-and-gas/thirsty-industries-oil-and-gas-hero.jpg",
-    "url": "articles/thirsty-industries-oil-and-gas/"
+    "url": "articles/thirsty-industries-oil-and-gas/",
+    "number": "3 barrels",
+    "subject": "of water produced with every barrel of oil, worldwide, most of it too salty for anything and injected back underground",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-oil-and-gas/thirsty-industries-oil-and-gas-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-oil-and-gas/thirsty-industries-oil-and-gas-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-oil-and-gas/thirsty-industries-oil-and-gas-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-semiconductors",
@@ -723,7 +1828,24 @@
     "date": "2026-09-23",
     "minutes": 7,
     "cover": "assets/articles/thirsty-industries-semiconductors/thirsty-industries-semiconductors-hero.jpg",
-    "url": "articles/thirsty-industries-semiconductors/"
+    "url": "articles/thirsty-industries-semiconductors/",
+    "number": "150,000 m³",
+    "subject": "of water a day used by the largest chipmaker's fabs in Taiwan, the equivalent of a city of half a million, most of it purified to nothing and then recycled",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-semiconductors/thirsty-industries-semiconductors-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-semiconductors/thirsty-industries-semiconductors-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-semiconductors/thirsty-industries-semiconductors-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-istanbul",
@@ -734,7 +1856,24 @@
     "date": "2026-09-23",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-istanbul/thirsty-places-istanbul-hero.jpg",
-    "url": "articles/thirsty-places-istanbul/"
+    "url": "articles/thirsty-places-istanbul/",
+    "number": "19.7%",
+    "subject": "the level of Istanbul's reservoirs in January 2021, the lowest in fifteen years, with about forty five days of supply left",
+    "hero": {
+      "src": "assets/articles/thirsty-places-istanbul/thirsty-places-istanbul-hero.jpg",
+      "w": 1800,
+      "h": 1196,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-istanbul/thirsty-places-istanbul-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-istanbul/thirsty-places-istanbul-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-nairobi",
@@ -745,7 +1884,24 @@
     "date": "2026-09-23",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-nairobi/thirsty-places-nairobi-hero.jpg",
-    "url": "articles/thirsty-places-nairobi/"
+    "url": "articles/thirsty-places-nairobi/",
+    "number": "500,000 m³",
+    "subject": "a day supplied to Nairobi against a demand of about 800,000, a gap that has put the city on rationing by rota since 2017",
+    "hero": {
+      "src": "assets/articles/thirsty-places-nairobi/thirsty-places-nairobi-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-nairobi/thirsty-places-nairobi-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-nairobi/thirsty-places-nairobi-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-sydney",
@@ -756,7 +1912,24 @@
     "date": "2026-09-23",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-sydney/thirsty-places-sydney-hero.jpg",
-    "url": "articles/thirsty-places-sydney/"
+    "url": "articles/thirsty-places-sydney/",
+    "number": "250 ML",
+    "subject": "a day from the Kurnell desalination plant when it runs, about fifteen percent of Sydney's demand, and the size of the plant now being doubled",
+    "hero": {
+      "src": "assets/articles/thirsty-places-sydney/thirsty-places-sydney-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-sydney/thirsty-places-sydney-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-sydney/thirsty-places-sydney-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-sunflower-oil",
@@ -767,7 +1940,24 @@
     "date": "2026-09-23",
     "minutes": 7,
     "cover": "assets/articles/thirsty-sunflower-oil/thirsty-sunflower-oil-hero.jpg",
-    "url": "articles/thirsty-sunflower-oil/"
+    "url": "articles/thirsty-sunflower-oil/",
+    "number": "6,800 L",
+    "subject": "of water for one kilogram of sunflower oil, nearly all of it rain on the steppe, against about 4,300 for rapeseed and 14,500 for olive oil",
+    "hero": {
+      "src": "assets/articles/thirsty-sunflower-oil/thirsty-sunflower-oil-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-sunflower-oil/thirsty-sunflower-oil-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-sunflower-oil/thirsty-sunflower-oil-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "myth-dishwasher",
@@ -778,7 +1968,24 @@
     "date": "2026-09-22",
     "minutes": 6,
     "cover": "assets/articles/myth-dishwasher/myth-dishwasher-hero.jpg",
-    "url": "articles/myth-dishwasher/"
+    "url": "articles/myth-dishwasher/",
+    "number": "10 L",
+    "subject": "of water for a full load in a modern dishwasher, against 40 to 100 for the same dishes washed by hand under a running tap",
+    "hero": {
+      "src": "assets/articles/myth-dishwasher/myth-dishwasher-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/myth-dishwasher/myth-dishwasher-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/myth-dishwasher/myth-dishwasher-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "myth-lawns",
@@ -789,7 +1996,24 @@
     "date": "2026-09-22",
     "minutes": 6,
     "cover": "assets/articles/myth-lawns/myth-lawns-hero.jpg",
-    "url": "articles/myth-lawns/"
+    "url": "articles/myth-lawns/",
+    "number": "9 L",
+    "subject": "of water a week for every square metre of lawn kept green in a hot dry summer, about half a bath for a small front garden",
+    "hero": {
+      "src": "assets/articles/myth-lawns/myth-lawns-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/myth-lawns/myth-lawns-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/myth-lawns/myth-lawns-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-cholera",
@@ -800,7 +2024,24 @@
     "date": "2026-09-22",
     "minutes": 7,
     "cover": "assets/articles/plain-water-cholera/plain-water-cholera-hero.jpg",
-    "url": "articles/plain-water-cholera/"
+    "url": "articles/plain-water-cholera/",
+    "number": "1854",
+    "subject": "the year John Snow removed the handle of the Broad Street pump in London and showed that cholera travelled in water",
+    "hero": {
+      "src": "assets/articles/plain-water-cholera/plain-water-cholera-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-cholera/plain-water-cholera-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-cholera/plain-water-cholera-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-lead",
@@ -811,7 +2052,24 @@
     "date": "2026-09-22",
     "minutes": 7,
     "cover": "assets/articles/plain-water-lead/plain-water-lead-hero.jpg",
-    "url": "articles/plain-water-lead/"
+    "url": "articles/plain-water-lead/",
+    "number": "0",
+    "subject": "the level of lead in drinking water below which no harm has been found, and the goal every regulator has set and none has reached",
+    "hero": {
+      "src": "assets/articles/plain-water-lead/plain-water-lead-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-lead/plain-water-lead-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-lead/plain-water-lead-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-nitrate",
@@ -822,7 +2080,24 @@
     "date": "2026-09-22",
     "minutes": 6,
     "cover": "assets/articles/plain-water-nitrate/plain-water-nitrate-hero.jpg",
-    "url": "articles/plain-water-nitrate/"
+    "url": "articles/plain-water-nitrate/",
+    "number": "50 mg/L",
+    "subject": "the World Health Organization and European limit for nitrate in drinking water, exceeded by a fifth of the wells in Europe's farming regions",
+    "hero": {
+      "src": "assets/articles/plain-water-nitrate/plain-water-nitrate-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-nitrate/plain-water-nitrate-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-nitrate/plain-water-nitrate-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-tailings",
@@ -833,7 +2108,24 @@
     "date": "2026-09-22",
     "minutes": 7,
     "cover": "assets/articles/plain-water-tailings/plain-water-tailings-hero.jpg",
-    "url": "articles/plain-water-tailings/"
+    "url": "articles/plain-water-tailings/",
+    "number": "270",
+    "subject": "people killed at Brumadinho in Brazil in January 2019, when a tailings dam collapsed and a wave of mud reached the mine's canteen in minutes",
+    "hero": {
+      "src": "assets/articles/plain-water-tailings/plain-water-tailings-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-tailings/plain-water-tailings-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-tailings/plain-water-tailings-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-battery",
@@ -844,7 +2136,24 @@
     "date": "2026-09-22",
     "minutes": 7,
     "cover": "assets/articles/thirsty-battery/thirsty-battery-hero.jpg",
-    "url": "articles/thirsty-battery/"
+    "url": "articles/thirsty-battery/",
+    "number": "2 million L",
+    "subject": "of brine evaporated, roughly, for the lithium in one electric car battery, before the nickel, cobalt and graphite are counted",
+    "hero": {
+      "src": "assets/articles/thirsty-battery/thirsty-battery-hero.jpg",
+      "w": 1800,
+      "h": 1800,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-battery/thirsty-battery-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-battery/thirsty-battery-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-car",
@@ -855,7 +2164,24 @@
     "date": "2026-09-22",
     "minutes": 7,
     "cover": "assets/articles/thirsty-car/thirsty-car-hero.jpg",
-    "url": "articles/thirsty-car/"
+    "url": "articles/thirsty-car/",
+    "number": "150,000 L",
+    "subject": "of water to build one car, a middle estimate from a range that runs from 50,000 to 400,000",
+    "hero": {
+      "src": "assets/articles/thirsty-car/thirsty-car-hero.jpg",
+      "w": 1800,
+      "h": 1199,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-car/thirsty-car-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-car/thirsty-car-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-cotton-vs-polyester",
@@ -866,7 +2192,24 @@
     "date": "2026-09-22",
     "minutes": 7,
     "cover": "assets/articles/thirsty-cotton-vs-polyester/thirsty-cotton-vs-polyester-hero.jpg",
-    "url": "articles/thirsty-cotton-vs-polyester/"
+    "url": "articles/thirsty-cotton-vs-polyester/",
+    "number": "2,700 vs 60",
+    "subject": "litres of water in a cotton t-shirt against a polyester one, before either has been washed",
+    "hero": {
+      "src": "assets/articles/thirsty-cotton-vs-polyester/thirsty-cotton-vs-polyester-hero.jpg",
+      "w": 1800,
+      "h": 1197,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-cotton-vs-polyester/thirsty-cotton-vs-polyester-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-cotton-vs-polyester/thirsty-cotton-vs-polyester-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-pharma",
@@ -877,7 +2220,24 @@
     "date": "2026-09-22",
     "minutes": 7,
     "cover": "assets/articles/thirsty-industries-pharma/thirsty-industries-pharma-hero.jpg",
-    "url": "articles/thirsty-industries-pharma/"
+    "url": "articles/thirsty-industries-pharma/",
+    "number": "1 µg/L",
+    "subject": "the level at which antibiotics in a river begin to select for resistant bacteria, and the level found below pharmaceutical plants in India by the thousand",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-pharma/thirsty-industries-pharma-hero.jpg",
+      "w": 1800,
+      "h": 1199,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-pharma/thirsty-industries-pharma-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-pharma/thirsty-industries-pharma-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-palm-oil",
@@ -888,7 +2248,24 @@
     "date": "2026-09-22",
     "minutes": 7,
     "cover": "assets/articles/thirsty-palm-oil/thirsty-palm-oil-hero.jpg",
-    "url": "articles/thirsty-palm-oil/"
+    "url": "articles/thirsty-palm-oil/",
+    "number": "5,000 L",
+    "subject": "of water for one kilogram of palm oil, nearly all of it rain, against 14,500 for olive oil and 7,600 for rapeseed",
+    "hero": {
+      "src": "assets/articles/thirsty-palm-oil/thirsty-palm-oil-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-palm-oil/thirsty-palm-oil-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-palm-oil/thirsty-palm-oil-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-bangalore",
@@ -899,7 +2276,24 @@
     "date": "2026-09-22",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-bangalore/thirsty-places-bangalore-hero.jpg",
-    "url": "articles/thirsty-places-bangalore/"
+    "url": "articles/thirsty-places-bangalore/",
+    "number": "1,400 m",
+    "subject": "the height Bangalore's water has to be pumped from the Kaveri river, a hundred kilometres away, because the city has no river of its own",
+    "hero": {
+      "src": "assets/articles/thirsty-places-bangalore/thirsty-places-bangalore-hero.jpg",
+      "w": 1800,
+      "h": 1012,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-bangalore/thirsty-places-bangalore-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-bangalore/thirsty-places-bangalore-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-barcelona",
@@ -910,7 +2304,24 @@
     "date": "2026-09-22",
     "minutes": 6,
     "cover": "assets/articles/thirsty-places-barcelona/thirsty-places-barcelona-hero.jpg",
-    "url": "articles/thirsty-places-barcelona/"
+    "url": "articles/thirsty-places-barcelona/",
+    "number": "6",
+    "subject": "tanker ships of drinking water that sailed into Barcelona's port from Marseille and Tarragona in the drought of May 2008",
+    "hero": {
+      "src": "assets/articles/thirsty-places-barcelona/thirsty-places-barcelona-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-barcelona/thirsty-places-barcelona-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-barcelona/thirsty-places-barcelona-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-cairo",
@@ -921,7 +2332,24 @@
     "date": "2026-09-22",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-cairo/thirsty-places-cairo-hero.jpg",
-    "url": "articles/thirsty-places-cairo/"
+    "url": "articles/thirsty-places-cairo/",
+    "number": "97%",
+    "subject": "of Egypt's fresh water comes from the Nile, and 85 percent of the Nile's water comes from Ethiopia",
+    "hero": {
+      "src": "assets/articles/thirsty-places-cairo/thirsty-places-cairo-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-cairo/thirsty-places-cairo-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-cairo/thirsty-places-cairo-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-karachi",
@@ -932,7 +2360,24 @@
     "date": "2026-09-22",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-karachi/thirsty-places-karachi-hero.jpg",
-    "url": "articles/thirsty-places-karachi/"
+    "url": "articles/thirsty-places-karachi/",
+    "number": "50%",
+    "subject": "of Karachi's water demand that the piped system can meet, on a good day",
+    "hero": {
+      "src": "assets/articles/thirsty-places-karachi/thirsty-places-karachi-hero.jpg",
+      "w": 1800,
+      "h": 797,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-karachi/thirsty-places-karachi-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-karachi/thirsty-places-karachi-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-lagos",
@@ -943,7 +2388,24 @@
     "date": "2026-09-22",
     "minutes": 6,
     "cover": "assets/articles/thirsty-places-lagos/thirsty-places-lagos-hero.jpg",
-    "url": "articles/thirsty-places-lagos/"
+    "url": "articles/thirsty-places-lagos/",
+    "number": "10%",
+    "subject": "of Lagos households with a working piped water connection, in a city of over twenty million people",
+    "hero": {
+      "src": "assets/articles/thirsty-places-lagos/thirsty-places-lagos-hero.jpg",
+      "w": 1800,
+      "h": 1199,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-lagos/thirsty-places-lagos-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-lagos/thirsty-places-lagos-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-melbourne",
@@ -954,7 +2416,24 @@
     "date": "2026-09-22",
     "minutes": 6,
     "cover": "assets/articles/thirsty-places-melbourne/thirsty-places-melbourne-hero.jpg",
-    "url": "articles/thirsty-places-melbourne/"
+    "url": "articles/thirsty-places-melbourne/",
+    "number": "155 L",
+    "subject": "a day per person, the target Melbourne set itself in the drought and the level its use stayed near afterwards, from about 250 before",
+    "hero": {
+      "src": "assets/articles/thirsty-places-melbourne/thirsty-places-melbourne-hero.jpg",
+      "w": 1800,
+      "h": 1125,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-melbourne/thirsty-places-melbourne-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-melbourne/thirsty-places-melbourne-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-potato",
@@ -965,7 +2444,24 @@
     "date": "2026-09-22",
     "minutes": 6,
     "cover": "assets/articles/thirsty-potato/thirsty-potato-hero.jpg",
-    "url": "articles/thirsty-potato/"
+    "url": "articles/thirsty-potato/",
+    "number": "287 L",
+    "subject": "of water for one kilogram of potatoes, global average, against 1,800 for wheat and 2,500 for rice",
+    "hero": {
+      "src": "assets/articles/thirsty-potato/thirsty-potato-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-potato/thirsty-potato-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-potato/thirsty-potato-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-tomato",
@@ -976,7 +2472,24 @@
     "date": "2026-09-22",
     "minutes": 7,
     "cover": "assets/articles/thirsty-tomato/thirsty-tomato-hero.jpg",
-    "url": "articles/thirsty-tomato/"
+    "url": "articles/thirsty-tomato/",
+    "number": "214 L",
+    "subject": "of water for one kilogram of tomatoes, global average, from under 20 in a Dutch greenhouse to over 500 in a dry field",
+    "hero": {
+      "src": "assets/articles/thirsty-tomato/thirsty-tomato-hero.jpg",
+      "w": 1800,
+      "h": 1009,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-tomato/thirsty-tomato-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-tomato/thirsty-tomato-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-wool",
@@ -987,7 +2500,24 @@
     "date": "2026-09-22",
     "minutes": 6,
     "cover": "assets/articles/thirsty-wool/thirsty-wool-hero.jpg",
-    "url": "articles/thirsty-wool/"
+    "url": "articles/thirsty-wool/",
+    "number": "17,000 L",
+    "subject": "of water for one kilogram of clean wool, most of it rain on pasture, against about 60 for a kilogram of acrylic",
+    "hero": {
+      "src": "assets/articles/thirsty-wool/thirsty-wool-hero.jpg",
+      "w": 1800,
+      "h": 1205,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-wool/thirsty-wool-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-wool/thirsty-wool-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "myth-bath-vs-shower",
@@ -998,7 +2528,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/myth-bath-vs-shower/myth-bath-vs-shower-hero.jpg",
-    "url": "articles/myth-bath-vs-shower/"
+    "url": "articles/myth-bath-vs-shower/",
+    "number": "80 L",
+    "subject": "in a full standard bath, about the same as nine minutes under a typical shower",
+    "hero": {
+      "src": "assets/articles/myth-bath-vs-shower/myth-bath-vs-shower-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/myth-bath-vs-shower/myth-bath-vs-shower-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/myth-bath-vs-shower/myth-bath-vs-shower-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "myth-boiling-water",
@@ -1009,7 +2556,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/myth-boiling-water/myth-boiling-water-hero.jpg",
-    "url": "articles/myth-boiling-water/"
+    "url": "articles/myth-boiling-water/",
+    "number": "1 minute",
+    "subject": "at a rolling boil, enough to kill every waterborne pathogen",
+    "hero": {
+      "src": "assets/articles/myth-boiling-water/myth-boiling-water-hero.jpg",
+      "w": 1800,
+      "h": 1197,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/myth-boiling-water/myth-boiling-water-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/myth-boiling-water/myth-boiling-water-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "myth-desalination-is-the-answer",
@@ -1020,7 +2584,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/myth-desalination-is-the-answer/myth-desalination-is-the-answer-hero.jpg",
-    "url": "articles/myth-desalination-is-the-answer/"
+    "url": "articles/myth-desalination-is-the-answer/",
+    "number": "1%",
+    "subject": "of the world's freshwater withdrawals that all the desalination plants on Earth together could supply, at their full capacity",
+    "hero": {
+      "src": "assets/articles/myth-desalination-is-the-answer/myth-desalination-is-the-answer-hero.jpg",
+      "w": 1800,
+      "h": 1197,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/myth-desalination-is-the-answer/myth-desalination-is-the-answer-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/myth-desalination-is-the-answer/myth-desalination-is-the-answer-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "myth-flushable-wipes",
@@ -1031,7 +2612,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/myth-flushable-wipes/sewer-tunnel.jpg",
-    "url": "articles/myth-flushable-wipes/"
+    "url": "articles/myth-flushable-wipes/",
+    "number": "130 tonnes",
+    "subject": "the weight of the Whitechapel fatberg, London, 2017",
+    "hero": {
+      "src": "assets/articles/myth-flushable-wipes/sewer-tunnel.jpg",
+      "w": 1800,
+      "h": 1800,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/myth-flushable-wipes/sewer-tunnel-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/myth-flushable-wipes/sewer-tunnel-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "myth-rain-is-pure",
@@ -1042,7 +2640,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/myth-rain-is-pure/myth-rain-is-pure-hero.jpg",
-    "url": "articles/myth-rain-is-pure/"
+    "url": "articles/myth-rain-is-pure/",
+    "number": "10 mg/L",
+    "subject": "the dissolved solids in fresh rain, against a few hundred in tap water and 35,000 in the sea",
+    "hero": {
+      "src": "assets/articles/myth-rain-is-pure/myth-rain-is-pure-hero.jpg",
+      "w": 1800,
+      "h": 1195,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/myth-rain-is-pure/myth-rain-is-pure-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/myth-rain-is-pure/myth-rain-is-pure-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "myth-water-cant-run-out",
@@ -1053,7 +2668,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/myth-water-cant-run-out/myth-water-cant-run-out-hero.jpg",
-    "url": "articles/myth-water-cant-run-out/"
+    "url": "articles/myth-water-cant-run-out/",
+    "number": "10,000 years",
+    "subject": "the age of the water in some of the aquifers now being pumped for irrigation, and the time it would take to replace",
+    "hero": {
+      "src": "assets/articles/myth-water-cant-run-out/myth-water-cant-run-out-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/myth-water-cant-run-out/myth-water-cant-run-out-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/myth-water-cant-run-out/myth-water-cant-run-out-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-antiscalants",
@@ -1064,7 +2696,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/plain-water-antiscalants/plain-water-antiscalants-hero.jpg",
-    "url": "articles/plain-water-antiscalants/"
+    "url": "articles/plain-water-antiscalants/",
+    "number": "2 to 5 mg/L",
+    "subject": "the antiscalant dose that keeps a reverse osmosis plant's membranes clear of scale",
+    "hero": {
+      "src": "assets/articles/plain-water-antiscalants/plain-water-antiscalants-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-antiscalants/plain-water-antiscalants-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-antiscalants/plain-water-antiscalants-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-arsenic",
@@ -1075,7 +2724,24 @@
     "date": "2026-09-21",
     "minutes": 8,
     "cover": "assets/articles/plain-water-arsenic/plain-water-arsenic-hero.jpg",
-    "url": "articles/plain-water-arsenic/"
+    "url": "articles/plain-water-arsenic/",
+    "number": "10 µg/L",
+    "subject": "the World Health Organization guideline for arsenic in drinking water, and the level tens of millions of wells exceed",
+    "hero": {
+      "src": "assets/articles/plain-water-arsenic/plain-water-arsenic-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-arsenic/plain-water-arsenic-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-arsenic/plain-water-arsenic-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-bod",
@@ -1086,7 +2752,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/plain-water-bod/bacteria.jpg",
-    "url": "articles/plain-water-bod/"
+    "url": "articles/plain-water-bod/",
+    "number": "5 days",
+    "subject": "in a dark bottle at 20 degrees, the length of the BOD test",
+    "hero": {
+      "src": "assets/articles/plain-water-bod/bacteria.jpg",
+      "w": 1800,
+      "h": 1772,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-bod/bacteria-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-bod/bacteria-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-brine",
@@ -1097,7 +2780,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/plain-water-brine/plain-water-brine-hero.jpg",
-    "url": "articles/plain-water-brine/"
+    "url": "articles/plain-water-brine/",
+    "number": "1.5 L",
+    "subject": "of brine for every litre of desalinated water, on the world's average",
+    "hero": {
+      "src": "assets/articles/plain-water-brine/plain-water-brine-hero.jpg",
+      "w": 1800,
+      "h": 1012,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-brine/plain-water-brine-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-brine/plain-water-brine-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-cetp",
@@ -1108,7 +2808,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/plain-water-cetp/etp-walkway.jpg",
-    "url": "articles/plain-water-cetp/"
+    "url": "articles/plain-water-cetp/",
+    "number": "1 plant",
+    "subject": "for a whole industrial cluster, fed by a network of drains and paid for by every factory on it",
+    "hero": {
+      "src": "assets/articles/plain-water-cetp/etp-walkway.jpg",
+      "w": 1800,
+      "h": 2400,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-cetp/etp-walkway-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-cetp/etp-walkway-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-coagulation",
@@ -1119,7 +2836,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/plain-water-coagulation/beakers-pair.jpg",
-    "url": "articles/plain-water-coagulation/"
+    "url": "articles/plain-water-coagulation/",
+    "number": "6 beakers",
+    "subject": "in a jar test, the bench experiment that sets a treatment plant's chemical dose",
+    "hero": {
+      "src": "assets/articles/plain-water-coagulation/beakers-pair.jpg",
+      "w": 1800,
+      "h": 1351,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-coagulation/beakers-pair-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-coagulation/beakers-pair-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-day-zero",
@@ -1130,7 +2864,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/plain-water-day-zero/plain-water-day-zero-hero.jpg",
-    "url": "articles/plain-water-day-zero/"
+    "url": "articles/plain-water-day-zero/",
+    "number": "50 L",
+    "subject": "per person per day, the ration Cape Town imposed to push Day Zero back",
+    "hero": {
+      "src": "assets/articles/plain-water-day-zero/plain-water-day-zero-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-day-zero/plain-water-day-zero-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-day-zero/plain-water-day-zero-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-desalination",
@@ -1141,7 +2892,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/plain-water-desalination/desalination-el-prat.jpg",
-    "url": "articles/plain-water-desalination/"
+    "url": "articles/plain-water-desalination/",
+    "number": "100 million m³",
+    "subject": "of desalinated water produced worldwide every day",
+    "hero": {
+      "src": "assets/articles/plain-water-desalination/desalination-el-prat.jpg",
+      "w": 1800,
+      "h": 2400,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-desalination/desalination-el-prat-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-desalination/desalination-el-prat-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-disinfection",
@@ -1152,7 +2920,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/plain-water-disinfection/beaker-hold.jpg",
-    "url": "articles/plain-water-disinfection/"
+    "url": "articles/plain-water-disinfection/",
+    "number": "0.2 to 0.5 mg/L",
+    "subject": "the free chlorine residual the World Health Organization recommends at the tap",
+    "hero": {
+      "src": "assets/articles/plain-water-disinfection/beaker-hold.jpg",
+      "w": 1800,
+      "h": 2399,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-disinfection/beaker-hold-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-disinfection/beaker-hold-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-fluoride",
@@ -1163,7 +2948,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/plain-water-fluoride/plain-water-fluoride-hero.jpg",
-    "url": "articles/plain-water-fluoride/"
+    "url": "articles/plain-water-fluoride/",
+    "number": "1.5 mg/L",
+    "subject": "the World Health Organization guideline for fluoride in drinking water, above which the harm begins",
+    "hero": {
+      "src": "assets/articles/plain-water-fluoride/plain-water-fluoride-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-fluoride/plain-water-fluoride-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-fluoride/plain-water-fluoride-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-greywater",
@@ -1174,7 +2976,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/plain-water-greywater/inlet-outlet.jpg",
-    "url": "articles/plain-water-greywater/"
+    "url": "articles/plain-water-greywater/",
+    "number": "50 to 80%",
+    "subject": "of a household's wastewater is greywater",
+    "hero": {
+      "src": "assets/articles/plain-water-greywater/inlet-outlet.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-greywater/inlet-outlet-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-greywater/inlet-outlet-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-hard-water",
@@ -1185,7 +3004,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/plain-water-hard-water/limescale.jpg",
-    "url": "articles/plain-water-hard-water/"
+    "url": "articles/plain-water-hard-water/",
+    "number": "280 mg/L",
+    "subject": "the hardness of London's tap water, drawn through chalk",
+    "hero": {
+      "src": "assets/articles/plain-water-hard-water/limescale.jpg",
+      "w": 1800,
+      "h": 2133,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-hard-water/limescale-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-hard-water/limescale-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-leaks",
@@ -1196,7 +3032,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/plain-water-leaks/plain-water-leaks-hero.jpg",
-    "url": "articles/plain-water-leaks/"
+    "url": "articles/plain-water-leaks/",
+    "number": "30%",
+    "subject": "of the water put into the world's supply networks is lost before it reaches a tap, about 126 billion cubic metres a year",
+    "hero": {
+      "src": "assets/articles/plain-water-leaks/plain-water-leaks-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-leaks/plain-water-leaks-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-leaks/plain-water-leaks-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-legionella",
@@ -1207,7 +3060,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/plain-water-legionella/plain-water-legionella-hero.jpg",
-    "url": "articles/plain-water-legionella/"
+    "url": "articles/plain-water-legionella/",
+    "number": "60 °C",
+    "subject": "the temperature a hot water system has to reach to stop Legionella growing in it",
+    "hero": {
+      "src": "assets/articles/plain-water-legionella/plain-water-legionella-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-legionella/plain-water-legionella-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-legionella/plain-water-legionella-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-membranes",
@@ -1218,7 +3088,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/plain-water-membranes/membrane-test.jpg",
-    "url": "articles/plain-water-membranes/"
+    "url": "articles/plain-water-membranes/",
+    "number": "0.01 µm",
+    "subject": "the pore size of an ultrafiltration membrane, small enough to stop a virus",
+    "hero": {
+      "src": "assets/articles/plain-water-membranes/membrane-test.jpg",
+      "w": 1800,
+      "h": 1948,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-membranes/membrane-test-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-membranes/membrane-test-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-microplastics",
@@ -1229,7 +3116,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/plain-water-microplastics/plain-water-microplastics-hero.jpg",
-    "url": "articles/plain-water-microplastics/"
+    "url": "articles/plain-water-microplastics/",
+    "number": "240,000",
+    "subject": "plastic particles in a litre of bottled water, most of them nanoplastics, by the 2024 study that counted the smallest ones",
+    "hero": {
+      "src": "assets/articles/plain-water-microplastics/plain-water-microplastics-hero.jpg",
+      "w": 1800,
+      "h": 1199,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-microplastics/plain-water-microplastics-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-microplastics/plain-water-microplastics-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-nitrogen",
@@ -1240,7 +3144,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/plain-water-nitrogen/aeration-tank.jpg",
-    "url": "articles/plain-water-nitrogen/"
+    "url": "articles/plain-water-nitrogen/",
+    "number": "40 mg/L",
+    "subject": "of nitrogen in typical raw sewage, nearly all of it as ammonia from urine",
+    "hero": {
+      "src": "assets/articles/plain-water-nitrogen/aeration-tank.jpg",
+      "w": 1800,
+      "h": 2400,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-nitrogen/aeration-tank-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-nitrogen/aeration-tank-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-pfas",
@@ -1251,7 +3172,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/plain-water-pfas/plain-water-pfas-hero.jpg",
-    "url": "articles/plain-water-pfas/"
+    "url": "articles/plain-water-pfas/",
+    "number": "4 ng/L",
+    "subject": "the United States limit for PFOA and PFOS in drinking water since 2024, four parts per trillion",
+    "hero": {
+      "src": "assets/articles/plain-water-pfas/plain-water-pfas-hero.jpg",
+      "w": 1800,
+      "h": 1800,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-pfas/plain-water-pfas-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-pfas/plain-water-pfas-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-ph",
@@ -1262,7 +3200,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/plain-water-ph/lab-bench.jpg",
-    "url": "articles/plain-water-ph/"
+    "url": "articles/plain-water-ph/",
+    "number": "6.5 to 8.5",
+    "subject": "the pH range within which drinking water and most living things are comfortable",
+    "hero": {
+      "src": "assets/articles/plain-water-ph/lab-bench.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-ph/lab-bench-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-ph/lab-bench-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-phosphorus",
@@ -1273,7 +3228,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/plain-water-phosphorus/plain-water-phosphorus-hero.jpg",
-    "url": "articles/plain-water-phosphorus/"
+    "url": "articles/plain-water-phosphorus/",
+    "number": "1 mg/L",
+    "subject": "of phosphorus, the limit many sewage works must now meet, from about 8 in raw sewage",
+    "hero": {
+      "src": "assets/articles/plain-water-phosphorus/plain-water-phosphorus-hero.jpg",
+      "w": 1800,
+      "h": 1254,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-phosphorus/plain-water-phosphorus-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-phosphorus/plain-water-phosphorus-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-reverse-osmosis",
@@ -1284,7 +3256,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/plain-water-reverse-osmosis/newater-ro-bedok.jpg",
-    "url": "articles/plain-water-reverse-osmosis/"
+    "url": "articles/plain-water-reverse-osmosis/",
+    "number": "27 bar",
+    "subject": "the osmotic pressure of seawater, the force a plant has to overcome",
+    "hero": {
+      "src": "assets/articles/plain-water-reverse-osmosis/newater-ro-bedok.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-reverse-osmosis/newater-ro-bedok-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-reverse-osmosis/newater-ro-bedok-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-ultrapure",
@@ -1295,7 +3284,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/plain-water-ultrapure/plain-water-ultrapure-hero.jpg",
-    "url": "articles/plain-water-ultrapure/"
+    "url": "articles/plain-water-ultrapure/",
+    "number": "18.2 MΩ·cm",
+    "subject": "the resistivity of ultrapure water, at the limit of what pure water can be",
+    "hero": {
+      "src": "assets/articles/plain-water-ultrapure/plain-water-ultrapure-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-ultrapure/plain-water-ultrapure-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-ultrapure/plain-water-ultrapure-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-zld",
@@ -1306,7 +3312,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/plain-water-zld/dye-sludge.jpg",
-    "url": "articles/plain-water-zld/"
+    "url": "articles/plain-water-zld/",
+    "number": "0 L",
+    "subject": "what a zero liquid discharge plant sends to the river",
+    "hero": {
+      "src": "assets/articles/plain-water-zld/dye-sludge.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-zld/dye-sludge-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-zld/dye-sludge-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-almonds",
@@ -1317,7 +3340,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-almonds/thirsty-almonds-hero.jpg",
-    "url": "articles/thirsty-almonds/"
+    "url": "articles/thirsty-almonds/",
+    "number": "12 L",
+    "subject": "of irrigation water for one almond grown in California",
+    "hero": {
+      "src": "assets/articles/thirsty-almonds/thirsty-almonds-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-almonds/thirsty-almonds-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-almonds/thirsty-almonds-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-cheese",
@@ -1328,7 +3368,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-cheese/cows-pasture.jpg",
-    "url": "articles/thirsty-cheese/"
+    "url": "articles/thirsty-cheese/",
+    "number": "3,178 L",
+    "subject": "of water for one kilogram of cheese",
+    "hero": {
+      "src": "assets/articles/thirsty-cheese/cows-pasture.jpg",
+      "w": 1800,
+      "h": 2250,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-cheese/cows-pasture-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-cheese/cows-pasture-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-chicken",
@@ -1339,7 +3396,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-chicken/thirsty-chicken-hero.jpg",
-    "url": "articles/thirsty-chicken/"
+    "url": "articles/thirsty-chicken/",
+    "number": "4,325 L",
+    "subject": "of water for one kilogram of chicken meat, global average",
+    "hero": {
+      "src": "assets/articles/thirsty-chicken/thirsty-chicken-hero.jpg",
+      "w": 1800,
+      "h": 1195,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-chicken/thirsty-chicken-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-chicken/thirsty-chicken-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-egg",
@@ -1350,7 +3424,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-egg/thirsty-egg-hero.jpg",
-    "url": "articles/thirsty-egg/"
+    "url": "articles/thirsty-egg/",
+    "number": "196 L",
+    "subject": "of water for one egg",
+    "hero": {
+      "src": "assets/articles/thirsty-egg/thirsty-egg-hero.jpg",
+      "w": 1800,
+      "h": 1336,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-egg/thirsty-egg-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-egg/thirsty-egg-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-gold",
@@ -1361,7 +3452,24 @@
     "date": "2026-09-21",
     "minutes": 8,
     "cover": "assets/articles/thirsty-gold/thirsty-gold-hero.jpg",
-    "url": "articles/thirsty-gold/"
+    "url": "articles/thirsty-gold/",
+    "number": "3,500 L",
+    "subject": "of water for the gold in one wedding ring, about five grams, at the industry's average",
+    "hero": {
+      "src": "assets/articles/thirsty-gold/thirsty-gold-hero.jpg",
+      "w": 1800,
+      "h": 987,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-gold/thirsty-gold-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-gold/thirsty-gold-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-concrete",
@@ -1372,7 +3480,24 @@
     "date": "2026-09-21",
     "minutes": 8,
     "cover": "assets/articles/thirsty-industries-concrete/thirsty-industries-concrete-hero.jpg",
-    "url": "articles/thirsty-industries-concrete/"
+    "url": "articles/thirsty-industries-concrete/",
+    "number": "9%",
+    "subject": "of the world's industrial water withdrawals go to making concrete, by the only global estimate published",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-concrete/thirsty-industries-concrete-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-concrete/thirsty-industries-concrete-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-concrete/thirsty-industries-concrete-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-copper",
@@ -1383,7 +3508,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-industries-copper/thirsty-industries-copper-hero.jpg",
-    "url": "articles/thirsty-industries-copper/"
+    "url": "articles/thirsty-industries-copper/",
+    "number": "70,000 L",
+    "subject": "of water to produce one tonne of copper, at the average of the mines that report it",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-copper/thirsty-industries-copper-hero.jpg",
+      "w": 1800,
+      "h": 1196,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-copper/thirsty-industries-copper-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-copper/thirsty-industries-copper-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-data-centres",
@@ -1394,7 +3536,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-industries-data-centres/thirsty-industries-data-centres-hero.jpg",
-    "url": "articles/thirsty-industries-data-centres/"
+    "url": "articles/thirsty-industries-data-centres/",
+    "number": "23 billion L",
+    "subject": "of water consumed by one company's data centres in a single year, by its own report",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-data-centres/thirsty-industries-data-centres-hero.jpg",
+      "w": 1800,
+      "h": 1201,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-data-centres/thirsty-industries-data-centres-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-data-centres/thirsty-industries-data-centres-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-hydrogen",
@@ -1405,7 +3564,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-industries-hydrogen/thirsty-industries-hydrogen-hero.jpg",
-    "url": "articles/thirsty-industries-hydrogen/"
+    "url": "articles/thirsty-industries-hydrogen/",
+    "number": "9 L",
+    "subject": "of water split into every kilogram of hydrogen, before cooling and purification are counted",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-hydrogen/thirsty-industries-hydrogen-hero.jpg",
+      "w": 1800,
+      "h": 1012,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-hydrogen/thirsty-industries-hydrogen-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-hydrogen/thirsty-industries-hydrogen-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-leather",
@@ -1416,7 +3592,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-industries-leather/tannery-hides.jpg",
-    "url": "articles/thirsty-industries-leather/"
+    "url": "articles/thirsty-industries-leather/",
+    "number": "15 to 40 m³",
+    "subject": "of water per tonne of raw hides, in a tannery",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-leather/tannery-hides.jpg",
+      "w": 1800,
+      "h": 1800,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-leather/tannery-hides-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-leather/tannery-hides-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-power-stations",
@@ -1427,7 +3620,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-industries-power-stations/thirsty-industries-power-stations-hero.jpg",
-    "url": "articles/thirsty-industries-power-stations/"
+    "url": "articles/thirsty-industries-power-stations/",
+    "number": "41%",
+    "subject": "of the fresh water withdrawn in the United States goes to cooling power stations, the largest single use in the country",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-power-stations/thirsty-industries-power-stations-hero.jpg",
+      "w": 1800,
+      "h": 1198,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-power-stations/thirsty-industries-power-stations-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-power-stations/thirsty-industries-power-stations-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-steel",
@@ -1438,7 +3648,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-industries-steel/thirsty-industries-steel-hero.jpg",
-    "url": "articles/thirsty-industries-steel/"
+    "url": "articles/thirsty-industries-steel/",
+    "number": "3,300 L",
+    "subject": "of water consumed, and not returned, for every tonne of steel, against about 28,000 litres withdrawn",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-steel/thirsty-industries-steel-hero.jpg",
+      "w": 1800,
+      "h": 1477,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-steel/thirsty-industries-steel-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-steel/thirsty-industries-steel-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-leather-shoes",
@@ -1449,7 +3676,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-leather-shoes/thirsty-leather-shoes-hero.jpg",
-    "url": "articles/thirsty-leather-shoes/"
+    "url": "articles/thirsty-leather-shoes/",
+    "number": "8,000 L",
+    "subject": "of water for one pair of leather shoes",
+    "hero": {
+      "src": "assets/articles/thirsty-leather-shoes/thirsty-leather-shoes-hero.jpg",
+      "w": 1800,
+      "h": 1123,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-leather-shoes/thirsty-leather-shoes-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-leather-shoes/thirsty-leather-shoes-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-aral-sea",
@@ -1460,7 +3704,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-aral-sea/thirsty-places-aral-sea-hero.jpg",
-    "url": "articles/thirsty-places-aral-sea/"
+    "url": "articles/thirsty-places-aral-sea/",
+    "number": "90%",
+    "subject": "of the Aral Sea's volume gone since 1960",
+    "hero": {
+      "src": "assets/articles/thirsty-places-aral-sea/thirsty-places-aral-sea-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-aral-sea/thirsty-places-aral-sea-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-aral-sea/thirsty-places-aral-sea-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-beijing",
@@ -1471,7 +3732,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-beijing/thirsty-places-beijing-hero.jpg",
-    "url": "articles/thirsty-places-beijing/"
+    "url": "articles/thirsty-places-beijing/",
+    "number": "1,432 km",
+    "subject": "the length of the central route of the South to North Water Transfer, from the Han River to Beijing",
+    "hero": {
+      "src": "assets/articles/thirsty-places-beijing/thirsty-places-beijing-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-beijing/thirsty-places-beijing-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-beijing/thirsty-places-beijing-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-cape-town",
@@ -1482,7 +3760,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-cape-town/thirsty-places-cape-town-hero.jpg",
-    "url": "articles/thirsty-places-cape-town/"
+    "url": "articles/thirsty-places-cape-town/",
+    "number": "13.5%",
+    "subject": "of dam capacity, the level at which Cape Town's taps would have been turned off",
+    "hero": {
+      "src": "assets/articles/thirsty-places-cape-town/thirsty-places-cape-town-hero.jpg",
+      "w": 1800,
+      "h": 1012,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-cape-town/thirsty-places-cape-town-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-cape-town/thirsty-places-cape-town-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-chennai",
@@ -1493,7 +3788,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-chennai/thirsty-places-chennai-hero.jpg",
-    "url": "articles/thirsty-places-chennai/"
+    "url": "articles/thirsty-places-chennai/",
+    "number": "2.5 million L",
+    "subject": "of water in each train that ran to Chennai in the summer of 2019, fifty wagons at a time",
+    "hero": {
+      "src": "assets/articles/thirsty-places-chennai/thirsty-places-chennai-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-chennai/thirsty-places-chennai-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-chennai/thirsty-places-chennai-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-israel",
@@ -1504,7 +3816,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-israel/thirsty-places-israel-hero.jpg",
-    "url": "articles/thirsty-places-israel/"
+    "url": "articles/thirsty-places-israel/",
+    "number": "1965",
+    "subject": "the year drip irrigation went into production at a kibbutz in the Negev desert",
+    "hero": {
+      "src": "assets/articles/thirsty-places-israel/thirsty-places-israel-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-israel/thirsty-places-israel-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-israel/thirsty-places-israel-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-jakarta",
@@ -1515,7 +3844,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-jakarta/thirsty-places-jakarta-hero.jpg",
-    "url": "articles/thirsty-places-jakarta/"
+    "url": "articles/thirsty-places-jakarta/",
+    "number": "25 cm",
+    "subject": "a year, the rate at which parts of north Jakarta are sinking as the aquifer beneath them is pumped",
+    "hero": {
+      "src": "assets/articles/thirsty-places-jakarta/thirsty-places-jakarta-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-jakarta/thirsty-places-jakarta-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-jakarta/thirsty-places-jakarta-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-las-vegas",
@@ -1526,7 +3872,24 @@
     "date": "2026-09-21",
     "minutes": 8,
     "cover": "assets/articles/thirsty-places-las-vegas/thirsty-places-las-vegas-hero.jpg",
-    "url": "articles/thirsty-places-las-vegas/"
+    "url": "articles/thirsty-places-las-vegas/",
+    "number": "300,000 acre feet",
+    "subject": "Nevada's entire share of the Colorado River, the smallest of the seven states, on which Las Vegas lives",
+    "hero": {
+      "src": "assets/articles/thirsty-places-las-vegas/thirsty-places-las-vegas-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-las-vegas/thirsty-places-las-vegas-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-las-vegas/thirsty-places-las-vegas-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-lima",
@@ -1537,7 +3900,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-lima/thirsty-places-lima-hero.jpg",
-    "url": "articles/thirsty-places-lima/"
+    "url": "articles/thirsty-places-lima/",
+    "number": "9 mm",
+    "subject": "of rain a year in Lima, the second largest desert city on Earth after Cairo",
+    "hero": {
+      "src": "assets/articles/thirsty-places-lima/thirsty-places-lima-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-lima/thirsty-places-lima-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-lima/thirsty-places-lima-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-mexico-city",
@@ -1548,7 +3928,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-mexico-city/thirsty-places-mexico-city-hero.jpg",
-    "url": "articles/thirsty-places-mexico-city/"
+    "url": "articles/thirsty-places-mexico-city/",
+    "number": "50 cm",
+    "subject": "a year, the rate at which parts of Mexico City are sinking as the aquifer beneath them is pumped",
+    "hero": {
+      "src": "assets/articles/thirsty-places-mexico-city/thirsty-places-mexico-city-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-mexico-city/thirsty-places-mexico-city-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-mexico-city/thirsty-places-mexico-city-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-murray-darling",
@@ -1559,7 +3956,24 @@
     "date": "2026-09-21",
     "minutes": 8,
     "cover": "assets/articles/thirsty-places-murray-darling/thirsty-places-murray-darling-hero.jpg",
-    "url": "articles/thirsty-places-murray-darling/"
+    "url": "articles/thirsty-places-murray-darling/",
+    "number": "2,750 GL",
+    "subject": "of water a year that the Basin Plan set out to return from irrigation to the rivers, about a fifth of what farms had been taking",
+    "hero": {
+      "src": "assets/articles/thirsty-places-murray-darling/thirsty-places-murray-darling-hero.jpg",
+      "w": 1800,
+      "h": 1197,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-murray-darling/thirsty-places-murray-darling-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-murray-darling/thirsty-places-murray-darling-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-orange-county",
@@ -1570,7 +3984,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-orange-county/thirsty-places-orange-county-hero.jpg",
-    "url": "articles/thirsty-places-orange-county/"
+    "url": "articles/thirsty-places-orange-county/",
+    "number": "130 million gallons",
+    "subject": "a day, the capacity of the Groundwater Replenishment System, the largest potable reuse plant on Earth",
+    "hero": {
+      "src": "assets/articles/thirsty-places-orange-county/thirsty-places-orange-county-hero.jpg",
+      "w": 1800,
+      "h": 1197,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-orange-county/thirsty-places-orange-county-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-orange-county/thirsty-places-orange-county-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-phoenix",
@@ -1581,7 +4012,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-phoenix/thirsty-places-phoenix-hero.jpg",
-    "url": "articles/thirsty-places-phoenix/"
+    "url": "articles/thirsty-places-phoenix/",
+    "number": "541 km",
+    "subject": "the length of the Central Arizona Project canal that lifts Colorado River water across the desert to Phoenix and Tucson",
+    "hero": {
+      "src": "assets/articles/thirsty-places-phoenix/thirsty-places-phoenix-hero.jpg",
+      "w": 1800,
+      "h": 1126,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-phoenix/thirsty-places-phoenix-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-phoenix/thirsty-places-phoenix-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-sao-paulo",
@@ -1592,7 +4040,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-sao-paulo/thirsty-places-sao-paulo-hero.jpg",
-    "url": "articles/thirsty-places-sao-paulo/"
+    "url": "articles/thirsty-places-sao-paulo/",
+    "number": "5%",
+    "subject": "the level of the Cantareira reservoirs in early 2015, once the dead volume beneath the intakes had been counted in",
+    "hero": {
+      "src": "assets/articles/thirsty-places-sao-paulo/thirsty-places-sao-paulo-hero.jpg",
+      "w": 1800,
+      "h": 740,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-sao-paulo/thirsty-places-sao-paulo-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-sao-paulo/thirsty-places-sao-paulo-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-tehran",
@@ -1603,7 +4068,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-tehran/thirsty-places-tehran-hero.jpg",
-    "url": "articles/thirsty-places-tehran/"
+    "url": "articles/thirsty-places-tehran/",
+    "number": "5 dams",
+    "subject": "on the rivers of the Alborz mountains, which supply most of Tehran's water and fell to under a fifth of their capacity",
+    "hero": {
+      "src": "assets/articles/thirsty-places-tehran/thirsty-places-tehran-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-tehran/thirsty-places-tehran-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-tehran/thirsty-places-tehran-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-windhoek",
@@ -1614,7 +4096,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-windhoek/thirsty-places-windhoek-hero.jpg",
-    "url": "articles/thirsty-places-windhoek/"
+    "url": "articles/thirsty-places-windhoek/",
+    "number": "1968",
+    "subject": "the year Windhoek began drinking its own treated wastewater, the first city in the world to do so",
+    "hero": {
+      "src": "assets/articles/thirsty-places-windhoek/thirsty-places-windhoek-hero.jpg",
+      "w": 1800,
+      "h": 1157,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-windhoek/thirsty-places-windhoek-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-windhoek/thirsty-places-windhoek-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-pork",
@@ -1625,7 +4124,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-pork/thirsty-pork-hero.jpg",
-    "url": "articles/thirsty-pork/"
+    "url": "articles/thirsty-pork/",
+    "number": "5,988 L",
+    "subject": "of water for one kilogram of pork, global average",
+    "hero": {
+      "src": "assets/articles/thirsty-pork/thirsty-pork-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-pork/thirsty-pork-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-pork/thirsty-pork-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-smartphone",
@@ -1636,7 +4152,24 @@
     "date": "2026-09-21",
     "minutes": 8,
     "cover": "assets/articles/thirsty-smartphone/thirsty-smartphone-hero.jpg",
-    "url": "articles/thirsty-smartphone/"
+    "url": "articles/thirsty-smartphone/",
+    "number": "12,760 L",
+    "subject": "of water for one smartphone, by one of the few estimates that has been published in full",
+    "hero": {
+      "src": "assets/articles/thirsty-smartphone/thirsty-smartphone-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-smartphone/thirsty-smartphone-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-smartphone/thirsty-smartphone-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-sugar",
@@ -1647,7 +4180,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-sugar/thirsty-sugar-hero.jpg",
-    "url": "articles/thirsty-sugar/"
+    "url": "articles/thirsty-sugar/",
+    "number": "1,782 L",
+    "subject": "of water for one kilogram of cane sugar",
+    "hero": {
+      "src": "assets/articles/thirsty-sugar/thirsty-sugar-hero.jpg",
+      "w": 1800,
+      "h": 1012,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-sugar/thirsty-sugar-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-sugar/thirsty-sugar-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-tea",
@@ -1658,7 +4208,24 @@
     "date": "2026-09-21",
     "minutes": 7,
     "cover": "assets/articles/thirsty-tea/thirsty-tea-hero.jpg",
-    "url": "articles/thirsty-tea/"
+    "url": "articles/thirsty-tea/",
+    "number": "27 L",
+    "subject": "of water for one cup of tea",
+    "hero": {
+      "src": "assets/articles/thirsty-tea/thirsty-tea-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-tea/thirsty-tea-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-tea/thirsty-tea-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-tds",
@@ -1669,7 +4236,24 @@
     "date": "2026-08-24",
     "minutes": 8,
     "cover": "assets/articles/plain-water-tds/plain-water-tds-hero.jpg",
-    "url": "articles/plain-water-tds/"
+    "url": "articles/plain-water-tds/",
+    "number": "35,000 mg/L",
+    "subject": "of dissolved solids in a litre of seawater",
+    "hero": {
+      "src": "assets/articles/plain-water-tds/plain-water-tds-hero.jpg",
+      "w": 1800,
+      "h": 1337,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-tds/plain-water-tds-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-tds/plain-water-tds-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-avocado",
@@ -1680,7 +4264,24 @@
     "date": "2026-08-24",
     "minutes": 7,
     "cover": "assets/articles/thirsty-avocado/thirsty-avocado-hero.jpg",
-    "url": "articles/thirsty-avocado/"
+    "url": "articles/thirsty-avocado/",
+    "number": "400 L",
+    "subject": "of water for one avocado",
+    "hero": {
+      "src": "assets/articles/thirsty-avocado/thirsty-avocado-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-avocado/thirsty-avocado-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-avocado/thirsty-avocado-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-wine",
@@ -1691,7 +4292,24 @@
     "date": "2026-08-24",
     "minutes": 7,
     "cover": "assets/articles/thirsty-wine/thirsty-wine-hero.jpg",
-    "url": "articles/thirsty-wine/"
+    "url": "articles/thirsty-wine/",
+    "number": "109 L",
+    "subject": "of water for one 125 ml glass of wine",
+    "hero": {
+      "src": "assets/articles/thirsty-wine/thirsty-wine-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-wine/thirsty-wine-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-wine/thirsty-wine-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-sludge",
@@ -1702,7 +4320,24 @@
     "date": "2026-08-12",
     "minutes": 7,
     "cover": "assets/articles/plain-water-sludge/plain-water-sludge-hero.jpg",
-    "url": "articles/plain-water-sludge/"
+    "url": "articles/plain-water-sludge/",
+    "number": "up to 50%",
+    "subject": "of a treatment plant's running costs go to handling sludge",
+    "hero": {
+      "src": "assets/articles/plain-water-sludge/plain-water-sludge-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-sludge/plain-water-sludge-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-sludge/plain-water-sludge-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-food",
@@ -1713,7 +4348,24 @@
     "date": "2026-08-12",
     "minutes": 7,
     "cover": "assets/articles/thirsty-industries-food/thirsty-industries-food-hero.jpg",
-    "url": "articles/thirsty-industries-food/"
+    "url": "articles/thirsty-industries-food/",
+    "number": "50 to 70%",
+    "subject": "of a food and beverage plant's water is used to clean the equipment",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-food/thirsty-industries-food-hero.jpg",
+      "w": 1800,
+      "h": 1393,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-food/thirsty-industries-food-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-food/thirsty-industries-food-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-paper",
@@ -1724,7 +4376,24 @@
     "date": "2026-08-12",
     "minutes": 7,
     "cover": "assets/articles/thirsty-paper/thirsty-paper-hero.jpg",
-    "url": "articles/thirsty-paper/"
+    "url": "articles/thirsty-paper/",
+    "number": "10 L",
+    "subject": "of water for one sheet of A4 paper",
+    "hero": {
+      "src": "assets/articles/thirsty-paper/thirsty-paper-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-paper/thirsty-paper-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-paper/thirsty-paper-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-after-you-flush",
@@ -1735,7 +4404,24 @@
     "date": "2026-08-10",
     "minutes": 7,
     "cover": "assets/articles/plain-water-after-you-flush/plain-water-after-you-flush-hero.jpg",
-    "url": "articles/plain-water-after-you-flush/"
+    "url": "articles/plain-water-after-you-flush/",
+    "number": "12 to 24 hours",
+    "subject": "how long a flush spends inside a treatment plant",
+    "hero": {
+      "src": "assets/articles/plain-water-after-you-flush/plain-water-after-you-flush-hero.jpg",
+      "w": 1800,
+      "h": 1800,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-after-you-flush/plain-water-after-you-flush-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-after-you-flush/plain-water-after-you-flush-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-cod",
@@ -1746,7 +4432,24 @@
     "date": "2026-08-10",
     "minutes": 7,
     "cover": "assets/articles/plain-water-cod/plain-water-cod-hero.jpg",
-    "url": "articles/plain-water-cod/"
+    "url": "articles/plain-water-cod/",
+    "number": "200,000 mg/L",
+    "subject": "the chemical oxygen demand of plain milk",
+    "hero": {
+      "src": "assets/articles/plain-water-cod/plain-water-cod-hero.jpg",
+      "w": 1800,
+      "h": 2700,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-cod/plain-water-cod-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-cod/plain-water-cod-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-etp",
@@ -1757,7 +4460,24 @@
     "date": "2026-08-10",
     "minutes": 8,
     "cover": "assets/articles/plain-water-etp/plain-water-etp-hero.jpg",
-    "url": "articles/plain-water-etp/"
+    "url": "articles/plain-water-etp/",
+    "number": "50 to 60%",
+    "subject": "of a treatment plant's electricity goes to keeping bacteria breathing",
+    "hero": {
+      "src": "assets/articles/plain-water-etp/plain-water-etp-hero.jpg",
+      "w": 1800,
+      "h": 1012,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-etp/plain-water-etp-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-etp/plain-water-etp-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-bread",
@@ -1768,7 +4488,24 @@
     "date": "2026-08-10",
     "minutes": 7,
     "cover": "assets/articles/thirsty-bread/thirsty-bread-hero.jpg",
-    "url": "articles/thirsty-bread/"
+    "url": "articles/thirsty-bread/",
+    "number": "1,608 L",
+    "subject": "of water for one kilogram of bread",
+    "hero": {
+      "src": "assets/articles/thirsty-bread/thirsty-bread-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-bread/thirsty-bread-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-bread/thirsty-bread-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-milk",
@@ -1779,7 +4516,24 @@
     "date": "2026-08-10",
     "minutes": 7,
     "cover": "assets/articles/thirsty-milk/thirsty-milk-hero.jpg",
-    "url": "articles/thirsty-milk/"
+    "url": "articles/thirsty-milk/",
+    "number": "1,020 L",
+    "subject": "of water for one litre of milk",
+    "hero": {
+      "src": "assets/articles/thirsty-milk/thirsty-milk-hero.jpg",
+      "w": 1800,
+      "h": 2700,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-milk/thirsty-milk-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-milk/thirsty-milk-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "the-turn",
@@ -1790,7 +4544,24 @@
     "date": "2026-08-09",
     "minutes": 7,
     "cover": "assets/articles/the-turn/the-turn-hero.jpg",
-    "url": "articles/the-turn/"
+    "url": "articles/the-turn/",
+    "number": "70 to 90%",
+    "subject": "of industrial wastewater can be recovered and used again",
+    "hero": {
+      "src": "assets/articles/the-turn/the-turn-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/the-turn/the-turn-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/the-turn/the-turn-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-beef",
@@ -1801,7 +4572,24 @@
     "date": "2026-08-09",
     "minutes": 7,
     "cover": "assets/articles/thirsty-beef/thirsty-beef-hero.jpg",
-    "url": "articles/thirsty-beef/"
+    "url": "articles/thirsty-beef/",
+    "number": "3,100 L",
+    "subject": "of water for one 200 g steak",
+    "hero": {
+      "src": "assets/articles/thirsty-beef/thirsty-beef-hero.jpg",
+      "w": 1800,
+      "h": 1200,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-beef/thirsty-beef-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-beef/thirsty-beef-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-chocolate",
@@ -1812,7 +4600,24 @@
     "date": "2026-08-09",
     "minutes": 7,
     "cover": "assets/articles/thirsty-chocolate/thirsty-chocolate-hero.jpg",
-    "url": "articles/thirsty-chocolate/"
+    "url": "articles/thirsty-chocolate/",
+    "number": "1,700 L",
+    "subject": "of water for one 100 g bar of chocolate",
+    "hero": {
+      "src": "assets/articles/thirsty-chocolate/thirsty-chocolate-hero.jpg",
+      "w": 1800,
+      "h": 2700,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-chocolate/thirsty-chocolate-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-chocolate/thirsty-chocolate-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-rice",
@@ -1823,7 +4628,24 @@
     "date": "2026-08-09",
     "minutes": 7,
     "cover": "assets/articles/thirsty-rice/thirsty-rice-hero.jpg",
-    "url": "articles/thirsty-rice/"
+    "url": "articles/thirsty-rice/",
+    "number": "2,497 L",
+    "subject": "of water for one kilogram of rice",
+    "hero": {
+      "src": "assets/articles/thirsty-rice/thirsty-rice-hero.jpg",
+      "w": 1800,
+      "h": 2699,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-rice/thirsty-rice-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-rice/thirsty-rice-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "the-0-3-percent",
@@ -1834,7 +4656,24 @@
     "date": "2026-08-07",
     "minutes": 7,
     "cover": "assets/articles/the-0-3-percent/the-0-3-percent-hero.jpg",
-    "url": "articles/the-0-3-percent/"
+    "url": "articles/the-0-3-percent/",
+    "number": "0.3%",
+    "subject": "of the world's freshwater is in the rivers and lakes that supply most of what people use",
+    "hero": {
+      "src": "assets/articles/the-0-3-percent/the-0-3-percent-hero.jpg",
+      "w": 1800,
+      "h": 1800,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/the-0-3-percent/the-0-3-percent-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/the-0-3-percent/the-0-3-percent-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-coffee",
@@ -1845,7 +4684,24 @@
     "date": "2026-08-07",
     "minutes": 8,
     "cover": "assets/articles/thirsty-coffee/thirsty-coffee-hero.jpg",
-    "url": "articles/thirsty-coffee/"
+    "url": "articles/thirsty-coffee/",
+    "number": "140 L",
+    "subject": "of water for one cup of coffee",
+    "hero": {
+      "src": "assets/articles/thirsty-coffee/thirsty-coffee-hero.jpg",
+      "w": 1800,
+      "h": 2700,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-coffee/thirsty-coffee-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-coffee/thirsty-coffee-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-industries-textile",
@@ -1856,7 +4712,24 @@
     "date": "2026-08-07",
     "minutes": 7,
     "cover": "assets/articles/thirsty-industries-textile/thirsty-industries-textile-hero.jpg",
-    "url": "articles/thirsty-industries-textile/"
+    "url": "articles/thirsty-industries-textile/",
+    "number": "93 billion m³",
+    "subject": "of water withdrawn by the textile industry each year",
+    "hero": {
+      "src": "assets/articles/thirsty-industries-textile/thirsty-industries-textile-hero.jpg",
+      "w": 1800,
+      "h": 2700,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-industries-textile/thirsty-industries-textile-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-industries-textile/thirsty-industries-textile-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-jeans",
@@ -1867,7 +4740,24 @@
     "date": "2026-08-07",
     "minutes": 7,
     "cover": "assets/articles/thirsty-jeans/thirsty-jeans-hero.jpg",
-    "url": "articles/thirsty-jeans/"
+    "url": "articles/thirsty-jeans/",
+    "number": "8,000 L",
+    "subject": "of water for one pair of jeans",
+    "hero": {
+      "src": "assets/articles/thirsty-jeans/thirsty-jeans-hero.jpg",
+      "w": 1800,
+      "h": 2699,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-jeans/thirsty-jeans-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-jeans/thirsty-jeans-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-tshirt",
@@ -1878,7 +4768,24 @@
     "date": "2026-08-07",
     "minutes": 7,
     "cover": "assets/articles/thirsty-tshirt/thirsty-tshirt-hero.jpg",
-    "url": "articles/thirsty-tshirt/"
+    "url": "articles/thirsty-tshirt/",
+    "number": "2,700 L",
+    "subject": "of water for one cotton t-shirt",
+    "hero": {
+      "src": "assets/articles/thirsty-tshirt/thirsty-tshirt-hero.jpg",
+      "w": 1800,
+      "h": 2250,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-tshirt/thirsty-tshirt-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-tshirt/thirsty-tshirt-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "myth-bottled-water",
@@ -1889,7 +4796,22 @@
     "date": "2026-08-06",
     "minutes": 7,
     "cover": "assets/articles/myth-bottled-water/myth-bottled-water-hero.jpg",
-    "url": "articles/myth-bottled-water/"
+    "url": "articles/myth-bottled-water/",
+    "hero": {
+      "src": "assets/articles/myth-bottled-water/myth-bottled-water-hero.jpg",
+      "w": 1800,
+      "h": 1287,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/myth-bottled-water/myth-bottled-water-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/myth-bottled-water/myth-bottled-water-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "plain-water-wastewater",
@@ -1900,7 +4822,24 @@
     "date": "2026-08-06",
     "minutes": 7,
     "cover": "assets/articles/plain-water-wastewater/plain-water-wastewater-hero.jpg",
-    "url": "articles/plain-water-wastewater/"
+    "url": "articles/plain-water-wastewater/",
+    "number": "99%",
+    "subject": "of typical municipal wastewater is plain water",
+    "hero": {
+      "src": "assets/articles/plain-water-wastewater/plain-water-wastewater-hero.jpg",
+      "w": 1800,
+      "h": 1349,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/plain-water-wastewater/plain-water-wastewater-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/plain-water-wastewater/plain-water-wastewater-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "the-water-you-cant-see",
@@ -1911,7 +4850,24 @@
     "date": "2026-08-06",
     "minutes": 7,
     "cover": "assets/articles/the-water-you-cant-see/the-water-you-cant-see-hero.jpg",
-    "url": "articles/the-water-you-cant-see/"
+    "url": "articles/the-water-you-cant-see/",
+    "number": "10,000 L",
+    "subject": "of water in one ordinary day's purchases, spent before any of them reached the shop",
+    "hero": {
+      "src": "assets/articles/the-water-you-cant-see/the-water-you-cant-see-hero.jpg",
+      "w": 1800,
+      "h": 1350,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/the-water-you-cant-see/the-water-you-cant-see-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/the-water-you-cant-see/the-water-you-cant-see-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-beer",
@@ -1922,7 +4878,24 @@
     "date": "2026-08-06",
     "minutes": 7,
     "cover": "assets/articles/thirsty-beer/thirsty-beer-hero.jpg",
-    "url": "articles/thirsty-beer/"
+    "url": "articles/thirsty-beer/",
+    "number": "74 L",
+    "subject": "of water for one 250 ml glass of beer",
+    "hero": {
+      "src": "assets/articles/thirsty-beer/thirsty-beer-hero.jpg",
+      "w": 1800,
+      "h": 1193,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-beer/thirsty-beer-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-beer/thirsty-beer-hero-900.webp"
+        }
+      ]
+    }
   },
   {
     "slug": "thirsty-places-singapore",
@@ -1933,6 +4906,23 @@
     "date": "2026-08-06",
     "minutes": 7,
     "cover": "assets/articles/thirsty-places-singapore/thirsty-places-singapore-hero.jpg",
-    "url": "articles/thirsty-places-singapore/"
+    "url": "articles/thirsty-places-singapore/",
+    "number": "40%",
+    "subject": "of Singapore's water demand that NEWater can meet",
+    "hero": {
+      "src": "assets/articles/thirsty-places-singapore/thirsty-places-singapore-hero.jpg",
+      "w": 1800,
+      "h": 1395,
+      "webp": [
+        {
+          "w": 1800,
+          "src": "assets/articles/thirsty-places-singapore/thirsty-places-singapore-hero-1800.webp"
+        },
+        {
+          "w": 900,
+          "src": "assets/articles/thirsty-places-singapore/thirsty-places-singapore-hero-900.webp"
+        }
+      ]
+    }
   }
 ]
